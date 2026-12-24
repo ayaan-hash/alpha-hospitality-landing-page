@@ -73,7 +73,7 @@ const scenes = [
     shade(1560, 1920, 0, .9); live(t, hms(i * 900 + u * 240)); corners(50, 200, 980, 1400, '#cfd2cc', 44); credit(CREDIT[who[i]]);
     line([['March', 5.1, wb], ['2025', 5.33, { ...wb, font: 'num', k: .85 }]], t < 6.55 ? 540 : -2000, 440, 88, t, .42);
     line([['Marvel', 6.59, wb], ['goes', 6.95, wb], ['live', 7.2, { box: RED }]], t < 7.56 ? 540 : -2000, 440, 88, t, .42);
-    line([['names', 7.74, wb], ['on', 8.08, wb], ['chairs', 8.21, wb]], 540, 440, 88, t, .42);
+    line([['with', 7.58, wb], ['names', 7.74, wb], ['on', 8.08, wb], ['chairs', 8.21, wb]], 540, 440, 88, t, .42);
   }],
   [9, t => { // 27 names. Nearly five and a half hours.
     fill('#0a0c0f'); const p = prog(t, 9.05, 1.7), n = Math.floor(27 * p); live(t, hms(19620 * inout(p)));
@@ -122,16 +122,16 @@ const scenes = [
     const u = t - 23, z = 1.24 + u * .02, hit = t >= 26; fill('#e8b36a'); pic('dune', z, 905, 830, 520, 1010);
     const m = out(prog(t, 26, .35)), big = (s, x, y, size) => text(s, x, y, size, { font: 'bold', color: '#7a2c0c', align: 'center' });
     if (!hit) { const k = out(prog(t, 23.2, .5)); g.save(); g.globalAlpha = k; big('DUNE', 540, 830 - 90 * k, 390); g.restore(); }
-    else { big('DUNES', 540, lerp(740, 480, m), 320); if (t >= 26.5) big('DAY', 540, 765, 350); }
+    else { big('DUNES', 540, lerp(740, 480, m), 320); if (m > .25) big('DAY', 540, 765, 350); }
     pic('duneFront', z, 905, 830, 520, 1010); person('chalamet', 582, 1040 + (hit ? 130 * m : 0) + 500 * (1 - out(prog(t, 23.3, .5))), 390 + u * 8); shade(1500, 1920, 0, .8);
     if (t > 23.6) credit(CREDIT.chalamet);
     line([['Then', 23.1, bb], ['Dune', 23.27, bb], ['opened', 23.61, bb]], hit ? -2000 : 540, 300, 88, t, .42); line([['the', 23.96, bb], ['same', 24.03, { box: '#7a2c0c' }], ['day', 24.37, { box: '#7a2c0c' }]], t < 24.95 ? 540 : -2000, 1500, 88, t, .42);
     line([['It', 24.98, bb], ['got', 25.07, bb], ['its', 25.25, bb], ['own', 25.38, bb], ['name', 25.62, bb]], 540, 1500, 84, t, .42);
-    decode('Timothée Chalamet', 330, 1620, 50, t, 23.9, .4, { font: 'bold' });
+    if (t > 23.9) { g.fillStyle = 'rgba(5,7,10,.82)'; g.fillRect(312, 1572, 456, 66); } decode('Timothée Chalamet', 330, 1622, 50, t, 23.9, .4, { font: 'bold' });
   }],
   [27, t => { // A $50 popcorn bucket shaped like an IMAX projector
     const u = t - 27; fill(INK); pic('popcorn', .86 + u * .025, 800, 1500, 540, 1230); shade(0, 520, .95, .8); shade(520, 900, .8, 0); shade(1420, 1920, 0, .9);
-    line([['Dune', 27.1], ['sold', 27.3], ['a', 27.66]], 540, 340, 88, t); if (t > 27.69) { const k = 1.25 - .25 * out(prog(t, 27.69, .3)); g.save(); g.translate(540, 600); g.scale(k, k); g.shadowColor = '#ff9d2e'; g.shadowBlur = 45; text('$50', 0, 0, 300, { font: 'bold', align: 'center' }); g.restore(); }
+    line([['Dune', 27.1], ['sold', 27.3], ['a', 27.66]], 540, 310, 88, t); if (t > 27.69) { const k = 1.25 - .25 * out(prog(t, 27.69, .3)); g.save(); g.translate(540, 610); g.scale(k, k); g.shadowColor = '#ff9d2e'; g.shadowBlur = 45; text('$50', 0, 0, 300, { font: 'bold', align: 'center' }); g.restore(); }
     line([['popcorn', 28.3, it], ['bucket', 28.82, it]], 540, 735, 120, t);
     line([['shaped', 29.33, wb], ['like', 29.7, wb], ['a', 29.86, wb]], 540, 1290, 80, t, .42); line([['projector', 29.92, { box: '#b3480c' }]], 540, 1420, 92, t, .42);
     g.fillStyle = 'rgba(3,4,6,.8)'; g.fillRect(230, 1478, 620, 50); text('Stock photo, not the real bucket', 540, 1513, 30, { font: 'mono', align: 'center', color: '#e8dccb' });
@@ -155,7 +155,7 @@ const scenes = [
     const f = prog(t, 38.7, .3); if (f) { g.fillStyle = `rgba(0,0,0,${f})`; g.fillRect(0, 0, W, H); }
   }],
 ];
-const enter = { 3: ['blocks', .3], 5: ['stairs', .5], 9: ['blocks', .3], 15: ['threshold', .35], 18.5: ['blocks', .35], 23: ['threshold', .45], 27: ['stairs', .5], 30.5: ['blocks', .3], 34.5: ['threshold', .4] };
+const enter = { 3: ['blocks', .3], 5: ['stairs', .5], 9: ['blocks', .3], 15: ['threshold', .35], 18.5: ['blocks', .35], 23: ['threshold', .45], 27: ['blocks', .3], 30.5: ['blocks', .3], 34.5: ['threshold', .4] };
 const hits = [.73, 12.5, 15.98, 16.75, 26], bright = [12.5, 23, 30.5];
 
 window.ready = (async () => {
