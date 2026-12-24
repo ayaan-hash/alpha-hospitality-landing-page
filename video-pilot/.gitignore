@@ -2,3 +2,5 @@
 **/out/audio.wav
 **/out/still-*
 __pycache__/
+tools/.cache/
+**/photos/raw/
