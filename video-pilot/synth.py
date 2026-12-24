@@ -45,12 +45,13 @@ def master(here, DUR):
     ir = rng.normal(0, 1, (int(SR * 2.4), 2)) * np.exp(-np.arange(int(SR * 2.4)) / SR * 2.6)[:, None]; ir[:, 0] = filt(ir[:, 0], 180, 5000); ir[:, 1] = filt(ir[:, 1], 180, 5000); ir /= np.sqrt((ir ** 2).sum(0))
     M = len(wet) + len(ir); mix = dry + .55 * np.fft.irfft(np.fft.rfft(wet, M, 0) * np.fft.rfft(ir, M, 0), M, 0)[:len(dry)]
     mix = mix[:N]
+    mix = np.tanh(mix * 1.3)  # glue the music only; the voice stays clean
     v = os.path.join(here, 'assets/voice.wav')
     if os.path.exists(v):
         raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', v, '-af', 'highpass=f=80,loudnorm=I=-16', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
         vo = np.zeros(N); a = np.frombuffer(raw, np.float32)[:N]; vo[:len(a)] = a
-        env = np.convolve(np.abs(vo), np.ones(9600) / 9600, 'same'); mix = mix * (1 - .6 * np.minimum(1, env / .03))[:, None] + vo[:, None] * 1.6
-    mix = np.tanh(mix * 1.3); mix *= np.clip((DUR - np.arange(N) / SR) / .6, 0, 1)[:, None]; mix /= np.abs(mix).max() * 1.05
+        env = np.convolve(np.abs(vo), np.ones(9600) / 9600, 'same'); mix = mix * (1 - .72 * np.minimum(1, env / .03))[:, None] + vo[:, None] * 1.1
+    mix *= np.clip((DUR - np.arange(N) / SR) / .6, 0, 1)[:, None]; mix /= np.abs(mix).max() * 1.05
     os.makedirs(os.path.join(here, 'out'), exist_ok=True); tmp = os.path.join(here, 'out/_raw.wav')
     with wave.open(tmp, 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype('<i2').tobytes())
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', tmp, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', str(SR), os.path.join(here, 'out/audio.wav')], check=True); os.remove(tmp)

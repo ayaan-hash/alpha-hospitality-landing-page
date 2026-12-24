@@ -6,7 +6,7 @@ import { createRequire } from 'module'; import http from 'http'; import fs from 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const args = process.argv.slice(2), project = args[0]?.startsWith('--') ? args.shift().slice(2) : '', [mode, ...times] = args;
 const root = import.meta.dirname, dir = path.join(root, project), outDir = path.join(dir, 'out'), FPS = 24; fs.mkdirSync(outDir, { recursive: true });
-const srv = http.createServer((q, r) => { const f = path.join(root, path.normalize(q.url.split('?')[0])); fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': { '.html': 'text/html', '.js': 'text/javascript', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg' }[path.extname(f)] || 'text/plain' }); r.end(d); }); });
+const srv = http.createServer((q, r) => { const f = path.join(root, path.normalize(q.url.split('?')[0])); fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': { '.html': 'text/html', '.js': 'text/javascript', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp' }[path.extname(f)] || 'text/plain' }); r.end(d); }); });
 await new Promise(r => srv.listen(0, r));
 const browser = await chromium.launch();
 const open = async () => { const p = await browser.newPage(); p.on('pageerror', e => { console.error(e); process.exit(1); }); await p.goto(`http://localhost:${srv.address().port}/${project && project + '/'}index.html`); await p.evaluate(() => window.ready); return p; };
