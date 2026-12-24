@@ -18,6 +18,7 @@ Each video has its own folder here. `doomsday/` is the finished reference: copy 
 7. **Render.** `python3 <folder>/audio.py && node render.mjs --<folder>`. `range 7 9` re-renders only those seconds. The result is `<folder>/out/<folder>.mp4`.
 
 ## Check before sending
+- Names and acronyms are said the way people say them. Read the phonemes, not only the text: IMAX is "EYE-max", one word.
 - Text and faces: nothing overlapping, cut off or unreadable. Key text sits between y = 200 and y = 1520, clear of the Shorts buttons.
 - Payoff words stay up for at least a second. No empty frames after a cut.
 - Captions match the spoken words.

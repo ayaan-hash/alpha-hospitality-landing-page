@@ -9,47 +9,58 @@
  "lines": [
   [
    "Someone paid a thousand dollars. For one movie ticket.",
-   0.15
+   0.15,
+   0
   ],
   [
    "And the movie was still eight months away.",
-   0.2
+   0.2,
+   3.5
   ],
   [
    "The movie? Dune, Part Three.",
-   0.25
+   0.25,
+   5.75
   ],
   [
-   "But this ticket was for real I-MAX film. And only forty-one theaters on Earth could show it.",
-   0.25
+   "But this ticket was for real IMAX film. And only forty-one theaters on Earth could show it.",
+   0.25,
+   7.75
   ],
   [
-   "Nobody makes these projectors anymore. So I-MAX finds old ones, and rebuilds them.",
-   0.25
+   "Nobody makes these projectors anymore. So IMAX finds old ones, and rebuilds them.",
+   0.25,
+   14
   ],
   [
    "In April, they released one show a night. Gone, in minutes.",
-   0.2
+   0.2,
+   19.75
   ],
   [
    "One pair was listed for forty-five hundred dollars.",
-   0.25
+   0.25,
+   23.5
   ],
   [
    "By December, theaters were adding shows overnight. And most sold out.",
-   0.25
+   0.25,
+   26.75
   ],
   [
-   "The result? Fifty-nine million dollars. I-MAX's biggest global opening ever, outside China.",
-   0.35
+   "The result? Fifty-nine million dollars. IMAX's biggest global opening ever, outside China.",
+   0.35,
+   31.25
   ],
   [
    "They didn't just sell a movie. They sold a seat almost nobody could get.",
-   0.3
+   0.3,
+   38.25
   ],
   [
    "So. Would you pay a thousand dollars?",
-   0.9
+   0.9,
+   42.5
   ]
  ]
 }

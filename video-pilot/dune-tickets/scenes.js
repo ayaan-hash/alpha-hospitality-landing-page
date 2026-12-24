@@ -66,16 +66,16 @@ const scenes = [
   }],
   [7.75, t => { // But this ticket was for real IMAX film.
     const u = t - 7.75; fill(INK); pic(img.reels, 2.05 + u * .04, 420, 480, 540, 960, 'brightness(.55) saturate(1.2)'); shade(0, 700, .9, .2); shade(1300, 1920, 0, .95);
-    line([['But', 7.81], ['this', 7.91], ['ticket', 8.1], ['was', 8.45]], 540, 300, 92, t); line([['for', 8.67], ['real', 8.8, { ...it, color: GOLD }], ['IMAX', 9.36, { font: 'bold', color: GOLD }], ['film', 10.07, { font: 'bold', color: GOLD }]], 540, 425, 110, t);
-    const p = out(prog(t, 8.2, .35)), q = out(prog(t, 9.36, .4)); if (p) { filmFrame(540, 590, 22, 16, 11.5, 4, p, true); text('Normal film, 35mm', 540, 745, 40, { font: 'mono', align: 'center', alpha: p }); }
+    line([['But', 7.81], ['this', 7.91], ['ticket', 8.1], ['was', 8.45]], 540, 300, 92, t); line([['for', 8.67], ['real', 8.8, { ...it, color: GOLD }], ['IMAX', 9.34, { font: 'bold', color: GOLD }], ['film', 9.84, { font: 'bold', color: GOLD }]], 540, 425, 110, t);
+    const p = out(prog(t, 8.2, .35)), q = out(prog(t, 9.34, .4)); if (p) { filmFrame(540, 590, 22, 16, 11.5, 4, p, true); text('Normal film, 35mm', 540, 745, 40, { font: 'mono', align: 'center', alpha: p }); }
     if (q) { filmFrame(540, 1130, 70, 48.5, 11.5, 15, q); text('IMAX film, 70mm', 540, 1535, 48, { font: 'mono', align: 'center', alpha: q, color: GOLD }); } if (u < 1.6) note('IMAX film reels. Photo: WMrapids, CC0');
   }],
-  [10.75, t => { // And only forty-one theaters on Earth could show it.
-    fill('#0a0c0f'); line([['And', 10.89], ['only', 11.02, it]], 540, 280, 100, t); pop('41', 540, 660, 400, t, 11.32, { color: GOLD, glow: '#ff9d2e' });
-    const n = 2000 * out(prog(t, 10.75, .7)), lit = 41 * prog(t, 11.3, .9); for (let i = 0; i < n; i++) { g.fillStyle = 'rgba(243,243,236,.2)'; g.fillRect(115 + i % 50 * 17, 740 + Math.floor(i / 50) * 16, 9, 9); }
+  [10.5, t => { // And only forty-one theaters on Earth could show it.
+    fill('#0a0c0f'); line([['And', 10.66], ['only', 10.78, it]], 540, 280, 100, t); pop('41', 540, 660, 400, t, 11.07, { color: GOLD, glow: '#ff9d2e' });
+    const n = 2000 * out(prog(t, 10.5, .7)), lit = 41 * prog(t, 11.05, .9); for (let i = 0; i < n; i++) { g.fillStyle = 'rgba(243,243,236,.2)'; g.fillRect(115 + i % 50 * 17, 740 + Math.floor(i / 50) * 16, 9, 9); }
     for (let i = 0; i < lit; i++) { const k = Math.floor(hash(i * 3.7 + 1) * 2000), s = 17 + 4 * Math.sin(t * 6 + i); g.save(); g.shadowColor = '#ff9d2e'; g.shadowBlur = 24; square(119.5 + k % 50 * 17, 744.5 + Math.floor(k / 50) * 16, s, GOLD); g.restore(); }
-    line([['theaters', 11.98, wb], ['on', 12.52, wb], ['Earth', 12.64, wb]], 540, 1490, 92, t, .42); line([['could', 12.95], ['show', 13.13], ['it', 13.45]], 540, 1610, 76, t);
-    if (t > 11.6) note('Out of about 2,000 IMAX theaters worldwide', 1720);
+    line([['theaters', 11.71, wb], ['on', 12.25, wb], ['Earth', 12.36, wb]], 540, 1490, 92, t, .42); line([['could', 12.68], ['show', 12.86], ['it', 13.18]], 540, 1610, 76, t);
+    if (t > 11.4) note('Out of about 2,000 IMAX theaters worldwide', 1720);
   }],
   [14, t => { // Nobody makes these projectors anymore.
     const u = t - 14, z = 1.95 + u * .06; fill(INK); pic(img.projector, z, 440, 610, 540, 1010, 'brightness(1.05) contrast(1.1)'); shade(0, 620, .95, 0); shade(1350, 1920, 0, .95);
@@ -83,8 +83,8 @@ const scenes = [
     stamp('anymore', 540, 1490, 116, t, 15.6); note('A real IMAX film projector. Photo: DiscoA340, CC0');
   }],
   [16.5, t => { // So IMAX finds old ones, and rebuilds them.
-    const b = t >= 18.5, u = t - (b ? 18.5 : 16.5); fill(INK); b ? pic(img.threading, 1.32 + u * .05, 640, 760, 540, 960, 'brightness(1.35) contrast(1.05)') : pic(img.gt, 1.22 + u * .04, 720, 900, 540, 1000, 'contrast(1.05)'); shade(0, 620, .92, 0); shade(1250, 1920, 0, .95);
-    line([['So', 16.52], ['IMAX', 16.69, { font: 'bold', color: '#7cc4ff' }], ['finds', 17.44]], 540, 330, 104, t); line([['old', 17.85, it], ['ones', 18.18]], 540, 460, 116, t); line([['and', 18.51, wb], ['rebuilds', 18.64, { box: BLUE }], ['them', 19.16, wb]], 540, 1470, 96, t, .42);
+    const b = t >= 18.17, u = t - (b ? 18.17 : 16.5); fill(INK); b ? pic(img.threading, 1.32 + u * .05, 640, 760, 540, 960, 'brightness(1.35) contrast(1.05)') : pic(img.gt, 1.22 + u * .04, 720, 900, 540, 1000, 'contrast(1.05)'); shade(0, 620, .92, 0); shade(1250, 1920, 0, .95);
+    line([['So', 16.52], ['IMAX', 16.69, { font: 'bold', color: '#7cc4ff' }], ['finds', 17.17]], 540, 330, 104, t); line([['old', 17.58, it], ['ones', 17.87]], 540, 460, 116, t); line([['and', 18.19, wb], ['rebuilds', 18.32, { box: BLUE }], ['them', 18.84, wb]], 540, 1470, 96, t, .42);
     note(b ? 'Film running through one. Photo: DiscoA340, CC0' : 'Photo: William Hook, CC BY-SA 2.0');
   }],
   [19.75, t => { // In April, they released one show a night. Gone, in minutes.
@@ -109,8 +109,8 @@ const scenes = [
     person('villeneuve', 500, 1080 + 500 * (1 - out(prog(t, 31.3, .5))), 390 + (t - 31.25) * 9); shade(1480, 1920, 0, .85); if (t > 31.9) { g.fillStyle = 'rgba(5,7,10,.85)'; g.fillRect(214, 1500, 652, 116); text('Denis Villeneuve', 540, 1552, 52, { font: 'bold', align: 'center' }); text('Director', 540, 1598, 34, { font: 'mono', align: 'center', color: GOLD }); } note('Photo: Gage Skidmore, CC BY-SA 3.0');
   }],
   [34, t => { // IMAX's biggest global opening ever, outside China.
-    const u = t - 34, r = d => 500 * (1 - out(prog(u, d, .45))); glow('#0fa37f', 760, 1250, '#02231b'); line([["IMAX's", 34.1, { font: 'bold' }]], 540, 300, 104, t); pop('BIGGEST', 540, 530, 240, t, 34.85, { color: '#eafff7' }); line([['global', 35.26, it], ['opening', 35.78, it]], 540, 690, 128, t); pop('EVER', 540, 1000, 350, t, 36.18, { color: GOLD, glow: '#02231b' });
-    person('zendaya', 300, 1190 + r(0), 290 + u * 6); person('chalamet', 770, 1200 + r(.1), 300 + u * 6); shade(1500, 1920, 0, .9); line([['outside', 36.69, bb], ['China', 37.16, bb]], 540, 1560, 80, t, .42); note('Opening weekend, from IMAX. Photos: G. Skidmore, H. Krichel', 1840);
+    const u = t - 34, r = d => 500 * (1 - out(prog(u, d, .45))); glow('#0fa37f', 760, 1250, '#02231b'); line([["IMAX's", 34.06, { font: 'bold' }]], 540, 300, 104, t); pop('BIGGEST', 540, 530, 240, t, 34.61, { color: '#eafff7' }); line([['global', 35, it], ['opening', 35.53, it]], 540, 690, 128, t); pop('EVER', 540, 1000, 350, t, 35.93, { color: GOLD, glow: '#02231b' });
+    person('zendaya', 300, 1190 + r(0), 290 + u * 6); person('chalamet', 770, 1200 + r(.1), 300 + u * 6); shade(1500, 1920, 0, .9); line([['outside', 36.35, bb], ['China', 36.81, bb]], 540, 1560, 80, t, .42); note('Opening weekend, from IMAX. Photos: G. Skidmore, H. Krichel', 1840);
   }],
   [38.25, t => { // They didn't just sell a movie. They sold a seat almost nobody could get.
     const u = t - 38.25; fill(INK); pic(img.cinema, 1.86 + u * .04, 850, 560, 540, 1130, 'contrast(1.1)'); shade(0, 1000, .97, .15); shade(1500, 1920, 0, .95);
@@ -122,8 +122,8 @@ const scenes = [
     hook(t, t - 42.5, true); line([['So.', 42.56, bb]], t < 42.77 ? 540 : -2000, 330, 104, t, .42); line([['Would', 42.79, bb], ['you', 43.03, bb], ['pay', 43.13, bb]], 540, 330, 104, t, .42); if (t > 43.9) line([['Tell', 44.0, wb], ['me', 44.05, wb], ['below', 44.1, wb]], 540, 1660, 80, t, .42);
   }],
 ];
-const enter = { 3.5: ['blocks', .25], 5.75: ['threshold', .3], 7.75: ['stairs', .45], 10.75: ['blocks', .25], 14: ['threshold', .3], 16.5: ['blocks', .25], 19.75: ['blocks', .3], 23.5: ['stairs', .45], 26.75: ['threshold', .35], 31.25: ['blocks', .25], 34: ['blocks', .25], 38.25: ['threshold', .4], 42.5: ['blocks', .25] };
-const hits = [.72, 1.25, 4.58, 11.32, 15.6, 22.03, 30.21, 32.1], bright = [5.75, 31.25];
+const enter = { 3.5: ['blocks', .25], 5.75: ['threshold', .3], 7.75: ['stairs', .45], 10.5: ['blocks', .25], 14: ['threshold', .3], 16.5: ['blocks', .25], 19.75: ['blocks', .3], 23.5: ['stairs', .45], 26.75: ['threshold', .35], 31.25: ['blocks', .25], 34: ['blocks', .25], 38.25: ['threshold', .4], 42.5: ['blocks', .25] };
+const hits = [.72, 1.25, 4.58, 11.07, 15.6, 22.03, 30.21, 32.1], bright = [5.75, 31.25];
 
 window.ready = (async () => {
   await Promise.all(['500 20px Sans', '600 20px Sans', '20px Ital', '20px Num', '20px Pixel', '20px Goth', '500 20px Mono'].map(f => document.fonts.load(f)));

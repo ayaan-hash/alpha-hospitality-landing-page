@@ -1,7 +1,9 @@
 """python3 tools/voice.py <project>: reads <project>/script.json, writes assets/voice.wav and words.json.
 
 script.json: {"voice": "am_michael", "speed": 1.14, "say": {"imax": "AY M AE K S"},
-              "lines": [["Text to speak.", 0.2], ...]}   (number = pause after the line, in seconds)
+              "lines": [["Text to speak.", 0.2], ...]}   (number = pause after the line, in seconds;
+              an optional third value pins the line to that start time)
+IMAX is always spoken as one word, "EYE-max", never as letters: just write IMAX in the script.
 "say" gives phonemes for words the timing dictionary lacks. words.json holds each line's scene
 start (on the 120 BPM grid) and the start time of every word, for timing the captions.
 """
@@ -13,11 +15,12 @@ root = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); cache = os.p
 S = json.load(open(os.path.join(proj, 'script.json'), encoding='utf8')); voice, SR = S.get('voice', 'am_michael'), 24000
 npz = os.path.join(cache, voice + '.npz'); np.savez(npz, **{voice: np.fromfile(os.path.join(cache, f'js/package/voices/{voice}.bin'), np.float32).reshape(-1, 1, 256)})
 tts = Kokoro(os.path.join(cache, 'model.onnx'), npz); t, clips, words = 0.0, [], []
-for i, (line, gap) in enumerate(S['lines']):
-    a, _ = tts.create(line, voice=voice, speed=S.get('speed', 1.14), lang='en-us')
+for i, (line, gap, *pin) in enumerate(S['lines']):
+    a, _ = tts.create(re.sub(r'\bI-?MAX', 'eyemax', line), voice=voice, speed=S.get('speed', 1.14), lang='en-us')
     loud = np.where(np.abs(a) > .012)[0]; a = a[max(0, loud[0] - 300):loud[-1] + 1500]
     a = a / np.sqrt((a[np.abs(a) > .02] ** 2).mean()) * .085; a[-240:] *= np.linspace(1, 0, 240)
     if i: t = math.ceil(t * 4 - 1e-6) / 4
+    if pin: assert pin[0] >= t, f'line {i} cannot start before {t}'; t = pin[0]
     at = t + .06; tmp = os.path.join(cache, 'line.wav'); sf.write(tmp, a, SR)
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', tmp, '-ar', '16000', '-ac', '1', '-f', 's16le', '-'], capture_output=True, check=True).stdout
     spoken = re.findall(r"[a-z']+", line.lower().replace('i-max', 'imax').replace('-', ' ')); d = Decoder(samprate=16000, bestpath=False, loglevel='FATAL')
