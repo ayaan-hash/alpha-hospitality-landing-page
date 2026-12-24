@@ -133,19 +133,8 @@ const scenes = [
 
 // How each scene arrives: [kind, seconds]. A hard cut is the default.
 const enter = { 2: ['blocks', .3], 6: ['stairs', .5], 9: ['threshold', .4], 11: ['blocks', .3], 17.5: ['blocks', .35], 24: ['threshold', .3] };
+const bright = [6, 11, 15, 21.5]; // scenes with a light vignette
 const hits = [4, 15, 21.5, 26.5]; // short picture tears
-
-function render(t) {
-  let i = scenes.length - 1; while (scenes[i][0] > t) i--;
-  const [t0, fn] = scenes[i], [kind, d] = enter[t0] || [], next = scenes[i + 1]; g = main; g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = 'none';
-  if (kind && kind !== 'stairs' && t < t0 + d) {
-    drawTo(A, () => scenes[i - 1][1](t)); drawTo(B, () => fn(t)); g.drawImage(A, 0, 0);
-    kind === 'blocks' ? blocks(B, prog(t, t0, d), 60, i) : threshold(B, .1 + .9 * prog(t, t0, d), i);
-  } else fn(t);
-  for (const k in enter) if (enter[k][0] === 'stairs') { const p = prog(t, +k - enter[k][1] / 2, enter[k][1]); if (p > 0 && p < 1) stairs(p); }
-  for (const h of hits) if (t >= h && t < h + .17) glitch(1 - (t - h) / .17, Math.floor(t * 24));
-  finish(t, [6, 11, 15, 21.5].includes(t0) ? .14 : .45);
-}
 
 window.ready = (async () => {
   await Promise.all(['500 20px Sans', '600 20px Sans', '20px Ital', '20px Num', '20px Pixel', '20px Goth', '500 20px Mono'].map(f => document.fonts.load(f)));

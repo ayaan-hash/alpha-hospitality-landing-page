@@ -1,6 +1,6 @@
 // Reusable motion-graphics kit. Every function is a pure function of time, so
 // any frame can be rendered on its own, in any order.
-const W = 1920, H = 1080;
+const [W, H] = window.SIZE || [1920, 1080];
 const INK = '#05070a', PAPER = '#f3f3ec', RED = '#e0281f', TEAL = '#0fa37f', BLUE = '#1f6fd6', ORANGE = '#f08a00';
 const main = document.getElementById('c').getContext('2d');
 let g = main; // current drawing target
@@ -91,7 +91,7 @@ function faceBox(x, y, s, t) {
 function crosses(t, c = PAPER) {
   for (let i = 0; i < 7; i++) {
     const k = i + 20 * Math.floor(t * 2 + i * .37); if (hash(k) < .45) continue;
-    const x = 60 + hash(k + 1) * 1800, y = hash(k + 2) < .5 ? 70 : 1010;
+    const x = 60 + hash(k + 1) * (W - 120), y = hash(k + 2) < .5 ? 70 : H - 70;
     stroke([[x - 9, y], [x + 9, y]], 1, c, 2); stroke([[x, y - 9], [x, y + 9]], 1, c, 2);
   }
 }
@@ -118,13 +118,13 @@ function stairs(p, c = PAPER) { // big block wipe, covers the screen at p = .5
     const d = (x / W * .7 + hash(x * 3 + y) * .3) * .5; if (p > d && p < d + .5) g.fillRect(x, y, n, n);
   }
 }
-const lo = layer(192, 108), hi = layer();
+const LW = W / 10, LH = H / 10, lo = layer(LW, LH), hi = layer();
 function threshold(src, p, seed = 3) { // src breaks through where smooth noise beats a falling threshold
   if (p >= 1) { g.drawImage(src, 0, 0); return; }
-  const c = lo.getContext('2d'), im = c.createImageData(192, 108);
-  for (let y = 0; y < 108; y++) for (let x = 0; x < 192; x++) {
+  const c = lo.getContext('2d'), im = c.createImageData(LW, LH);
+  for (let y = 0; y < LH; y++) for (let x = 0; x < LW; x++) {
     const n = .5 + .22 * Math.sin(x * .09 + seed) * Math.cos(y * .13 - seed) + .16 * Math.sin(x * .021 * seed + y * .31) + .12 * Math.sin(y * .9 + 3 * Math.sin(x * .2));
-    im.data[(y * 192 + x) * 4 + 3] = n < p * 1.15 ? 255 : 0;
+    im.data[(y * LW + x) * 4 + 3] = n < p * 1.15 ? 255 : 0;
   }
   c.putImageData(im, 0, 0);
   drawTo(hi, () => { g.globalCompositeOperation = 'source-over'; g.clearRect(0, 0, W, H); g.imageSmoothingEnabled = false; g.drawImage(lo, 0, 0, W, H); g.globalCompositeOperation = 'source-in'; g.drawImage(src, 0, 0); g.globalCompositeOperation = 'source-over'; });
@@ -207,4 +207,18 @@ function figure(x, y, w, { yaw = 0, v = 0, id, pal = ['#07090c', '#4c5052', '#a6
     for (let a = 0; a < 12; a++) g.drawImage(o, x + Math.round(Math.cos(a * Math.PI / 6)) * outline, y + Math.round(Math.sin(a * Math.PI / 6)) * outline, w, h);
   }
   g.drawImage(c, x, y, w, h); g.restore();
+}
+
+// ---------- player ----------
+// Each video defines: scenes, enter (transitions), hits, bright.
+function render(t) {
+  let i = scenes.length - 1; while (scenes[i][0] > t) i--;
+  const [t0, fn] = scenes[i], [kind, d] = enter[t0] || [], next = scenes[i + 1]; g = main; g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = 'none';
+  if (kind && kind !== 'stairs' && t < t0 + d) {
+    drawTo(A, () => scenes[i - 1][1](t)); drawTo(B, () => fn(t)); g.drawImage(A, 0, 0);
+    kind === 'blocks' ? blocks(B, prog(t, t0, d), 60, i) : threshold(B, .1 + .9 * prog(t, t0, d), i);
+  } else fn(t);
+  for (const k in enter) if (enter[k][0] === 'stairs') { const p = prog(t, +k - enter[k][1] / 2, enter[k][1]); if (p > 0 && p < 1) stairs(p); }
+  for (const h of hits) if (t >= h && t < h + .17) glitch(1 - (t - h) / .17, Math.floor(t * 24));
+  finish(t, bright.includes(t0) ? .14 : .45);
 }

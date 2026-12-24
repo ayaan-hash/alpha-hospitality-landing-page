@@ -1,4 +1,4 @@
-out/frames/
-out/audio.wav
-out/still-*
+**/out/frames/
+**/out/audio.wav
+**/out/still-*
 __pycache__/
