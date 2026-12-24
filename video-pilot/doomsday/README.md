@@ -92,5 +92,7 @@ Danny Ramirez: SWinxy (CC BY 4.0)
 Hannah John-Kamen: MTV UK on YouTube (CC BY 3.0)
 Alan Cumming: Christopher Macsurak (CC BY 2.0)
 Timothée Chalamet: Harald Krichel (CC BY-SA 4.0)
+Licences: creativecommons.org/licenses/by-sa/2.0, /by-sa/3.0, /by-sa/4.0, /by/2.0, /by/3.0, /by/4.0
+Originals: search each name on commons.wikimedia.org
 Other photos: Pexels.
 ```
