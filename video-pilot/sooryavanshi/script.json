@@ -1,0 +1,64 @@
+{
+ "voice": "am_michael",
+ "speed": 1.18,
+ "ipa": {
+  "Vaibhav Sooryavanshi": "vˈaɪbʌv sˌʊɹjəvˈʌnʃi",
+  "Sachin Tendulkar's": "sˈʌtʃɪn tɛndˈuːlkɚz",
+  "List A": "lˈɪst ˈeɪ",
+  "U-A-E": "jˌuːˌeɪˈiː"
+ },
+ "say": {
+  "vaibhav": "V AY B AH V",
+  "sooryavanshi": "S UH R Y AH V AH N SH IY",
+  "sachin": "S AH CH IH N",
+  "tendulkar's": "T EH N D UW L K ER Z",
+  "bihar": "B IH HH AA R",
+  "captained": "K AE P T AH N D"
+ },
+ "lines": [
+  [
+   "Two hundred runs. In fifty-two balls. He is fifteen years old.",
+   0.2
+  ],
+  [
+   "His name is Vaibhav Sooryavanshi.",
+   0.2
+  ],
+  [
+   "In July, he became the youngest man ever to play for India.",
+   0.2
+  ],
+  [
+   "Sachin Tendulkar's record. Gone.",
+   0.2
+  ],
+  [
+   "In November, against the U-A-E, he hit a hundred in twenty-eight balls.",
+   0.2
+  ],
+  [
+   "Then two hundred, in fifty-two. The old record? One hundred and three.",
+   0.2
+  ],
+  [
+   "Twenty-eight of those balls went for six.",
+   0.2
+  ],
+  [
+   "In December, he captained Bihar. The youngest captain in men's List A history. He made a hundred and two, off forty-two balls.",
+   0.2
+  ],
+  [
+   "Then, his first home game for India. Twenty-three, off nine balls.",
+   0.15
+  ],
+  [
+   "Two nights later? Twenty-six, off eleven.",
+   0.25
+  ],
+  [
+   "Most players wait years for one record. He is still fifteen.",
+   1.2
+  ]
+ ]
+}
