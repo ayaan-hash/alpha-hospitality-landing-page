@@ -18,6 +18,6 @@ else {
   const tmp = path.join(outDir, 'frames'), range = mode === 'range', n = range ? Math.ceil(times[1] * FPS) : FPS * DUR; let next = range ? Math.floor(times[0] * FPS) : 0; fs.mkdirSync(tmp, { recursive: true });
   await Promise.all(Array.from({ length: Math.min(4, os.cpus().length) }, async () => { const p = await open(); while (next < n) { const i = next++; await shot(p, i / FPS, path.join(tmp, `${String(i).padStart(4, '0')}.jpg`)); } }));
   const audio = path.join(outDir, 'audio.wav');
-  execFileSync('ffmpeg', ['-y', '-v', 'error', '-framerate', FPS, '-i', path.join(tmp, '%04d.jpg'), '-i', audio, '-c:v', 'libx264', '-crf', '23', '-preset', 'fast', '-maxrate', '10M', '-bufsize', '20M', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-shortest', '-movflags', '+faststart', path.join(outDir, `${project || 'altman-pilot'}.mp4`)]);
+  execFileSync('ffmpeg', ['-y', '-v', 'error', '-framerate', FPS, '-i', path.join(tmp, '%04d.jpg'), '-i', audio, '-c:v', 'libx264', '-crf', '23', '-preset', 'fast', '-maxrate', '10M', '-bufsize', '20M', '-vf', 'scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int+bicubic,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-shortest', '-movflags', '+faststart', path.join(outDir, `${project || 'altman-pilot'}.mp4`)]);
 }
 await browser.close(); srv.close();

@@ -3,24 +3,24 @@
 script.json: {"voice": "am_michael", "speed": 1.14, "say": {"imax": "AY M AE K S"},
               "lines": [["Text to speak.", 0.2], ...]}   (number = pause after the line, in seconds)
 "say" gives phonemes for words the timing dictionary lacks. words.json holds each line's scene
-start (on the 120 BPM grid) and the start time of every word, for timing the captions.
+start (on the beat grid: "grid" seconds, default 0.25 = 120 BPM) and the start time of every word, for timing the captions.
 """
 import json, math, os, re, subprocess, sys
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 from pocketsphinx import Decoder
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); cache = os.path.join(root, 'tools/.cache'); proj = os.path.join(root, sys.argv[1])
-S = json.load(open(os.path.join(proj, 'script.json'), encoding='utf8')); voice, SR = S.get('voice', 'am_michael'), 24000
+S = json.load(open(os.path.join(proj, 'script.json'), encoding='utf8')); voice, SR, GRID = S.get('voice', 'am_michael'), 24000, S.get('grid', .25)
 npz = os.path.join(cache, voice + '.npz'); np.savez(npz, **{voice: np.fromfile(os.path.join(cache, f'js/package/voices/{voice}.bin'), np.float32).reshape(-1, 1, 256)})
 tts = Kokoro(os.path.join(cache, 'model.onnx'), npz); t, clips, words = 0.0, [], []
 for i, (line, gap) in enumerate(S['lines']):
     a, _ = tts.create(line, voice=voice, speed=S.get('speed', 1.14), lang='en-us')
     loud = np.where(np.abs(a) > .012)[0]; a = a[max(0, loud[0] - 300):loud[-1] + 1500]
     a = a / np.sqrt((a[np.abs(a) > .02] ** 2).mean()) * .085; a[-240:] *= np.linspace(1, 0, 240)
-    if i: t = math.ceil(t * 4 - 1e-6) / 4
+    if i: t = round(math.ceil(t / GRID - 1e-6) * GRID, 3)
     at = t + .06; tmp = os.path.join(cache, 'line.wav'); sf.write(tmp, a, SR)
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', tmp, '-ar', '16000', '-ac', '1', '-f', 's16le', '-'], capture_output=True, check=True).stdout
-    spoken = re.findall(r"[a-z']+", line.lower().replace('i-max', 'imax').replace('-', ' ')); d = Decoder(samprate=16000, bestpath=False, loglevel='FATAL')
+    spoken = re.findall(r"[a-z']+", line.lower().replace('i-max', 'imax').replace('a.i.', 'ai').replace('-', ' ')); d = Decoder(samprate=16000, bestpath=False, loglevel='FATAL')
     for w in set(spoken):
         if d.lookup_word(w) is None:
             if w not in S.get('say', {}): sys.exit(f'Add "{w}" to "say" in script.json (CMU phonemes)')

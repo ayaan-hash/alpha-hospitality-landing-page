@@ -1,0 +1,62 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "grid": 0.28,
+ "say": {
+  "ai": "EY AY"
+ },
+ "lines": [
+  [
+   "When did you last click a blue link?",
+   0.25
+  ],
+  [
+   "If you searched for something today, how many websites did you open?",
+   0.3
+  ],
+  [
+   "Be honest. Maybe none. You just read the answer.",
+   0.3
+  ],
+  [
+   "Your customers do the same.",
+   0.35
+  ],
+  [
+   "They never left. They just stopped clicking.",
+   0.5
+  ],
+  [
+   "So, here's twenty twenty-seven.",
+   0.4
+  ],
+  [
+   "One. The AI answer is the new shop window. Three in four marketers plan to spend more to be seen there.",
+   0.35
+  ],
+  [
+   "Two. Proof beats polish. A third of consumers will turn away content with no clear source.",
+   0.35
+  ],
+  [
+   "Three. The AI bill lands. Consumer brands scale back a third of their AI projects.",
+   0.45
+  ],
+  [
+   "Keep chasing clicks, and you'll only count the ones you lose.",
+   0.45
+  ],
+  [
+   "But show real faces. Real customers. Straight answers.",
+   0.3
+  ],
+  [
+   "And people repeat you. So do the machines.",
+   0.45
+  ],
+  [
+   "In twenty twenty-seven, be the brand the answer can't leave out.",
+   3.2
+  ]
+ ]
+}
