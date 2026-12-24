@@ -1,0 +1,17 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "say": {"gta": "JH IY T IY EY", "endgame": "EH N D G EY M", "avengers": "AH V EH N JH ER Z"},
+ "lines": [
+  ["The new Avengers movie made a billion dollars in six days.", 0.15],
+  ["GTA six made almost four times that. On day one.", 0.25],
+  ["Three point seven nine billion dollars, says its publisher, Take-Two.", 0.25],
+  ["That beats everything Avengers Endgame ever made in theaters.", 0.25],
+  ["Even the lower outside estimate is two point three six billion.", 0.3],
+  ["How? First, the wait. GTA five came out in twenty thirteen.", 0.25],
+  ["Then, the head start. Thirty-two and a half million copies sold before launch.", 0.25],
+  ["And at eighty dollars a copy, that adds up fast.", 0.25],
+  ["In week five, it still sold about one and a half million copies.", 0.3],
+  ["Thirteen years of waiting. Paid off in one day.", 1.2]
+ ]
+}
