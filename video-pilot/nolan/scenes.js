@@ -34,7 +34,7 @@ function opening(t) {
   text('THE ODYSSEY', 60, 300, 96, { font: 'bold' });
   g.save(); g.shadowColor = 'rgba(0,20,24,.6)'; g.shadowBlur = 30; text('$20M', 540, 645, 392, { font: 'bold', align: 'center', color: GOLD }); g.restore();
   person('nyc1', 540, 1000 - t * 3, 555 + t * 10, img.nyc1, { shadow: 'rgba(2,28,33,.75)' }); floor(1500, 1720, '3,30,35');
-  g.save(); g.translate(540, 1452); g.rotate(-.03); g.fillStyle = CLAY; g.fillRect(-400, -98, 800, 178); text('+ A CUT', 0, 58, 186, { font: 'bold', align: 'center' }); g.restore();
+  g.save(); g.translate(540, 1452); g.rotate(-.03); g.fillStyle = CLAY; g.fillRect(-400, -98, 800, 178); text('UPFRONT', 0, 54, 172, { font: 'bold', align: 'center' }); g.restore();
 }
 const scenes = [
   [0, t => { // Christopher Nolan reportedly gets paid before the studio makes a profit.

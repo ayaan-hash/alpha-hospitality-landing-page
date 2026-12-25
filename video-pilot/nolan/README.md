@@ -1,4 +1,4 @@
-# Christopher Nolan Short: "$20M + a cut"
+# Christopher Nolan Short: "$20M upfront"
 
 29 seconds, 1080x1920, 24 fps. Finished video: `out/nolan.mp4`. Cover: `out/cover.jpg` (the first frame). Facts checked 25 December 2026.
 
@@ -24,6 +24,7 @@ Build: `python3 nolan/audio.py && node render.mjs --nolan`
 - "And that's just the advance. He also reportedly gets a cut" became "just an advance on his cut". Forbes describes the $20M as an advance against his share, so it is not paid on top of it.
 - "A cut of the ticket money" became "a share of the studio's ticket money", because cinemas keep part of each ticket.
 - "Most people in Hollywood wait" became "Most people with a cut wait". Most film workers have no cut at all.
+- The opening frame and title said "+ a cut". They now say "upfront", for the same reason.
 
 ## Sources
 
@@ -53,7 +54,7 @@ Changes: cropped, cut out and colour-treated. No face was altered. Pexels, by ph
 
 ## Posting
 
-**Title:** How Christopher Nolan Gets Paid: $20 MILLION + a Cut 🎬
+**Title:** How Christopher Nolan Gets Paid: $20 MILLION Upfront 🎬
 
 **Description:**
 
