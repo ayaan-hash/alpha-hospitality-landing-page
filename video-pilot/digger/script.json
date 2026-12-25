@@ -1,0 +1,40 @@
+{
+ "voice": "am_michael",
+ "speed": 1.17,
+ "say": {
+  "digger": "D IH G ER",
+  "deadline's": "D EH D L AY N Z",
+  "cruise's": "K R UW Z IH Z",
+  "it's": "IH T S"
+ },
+ "lines": [
+  [
+   "Tom Cruise's latest movie could lose two hundred and forty-five million dollars.",
+   0.2
+  ],
+  [
+   "It's called Digger. It opened to just eight million in the US and Canada.",
+   0.2
+  ],
+  [
+   "Variety says it cost up to a hundred and eighty million to make. Before marketing.",
+   0.2
+  ],
+  [
+   "Worldwide, it sold about fifty million in tickets.",
+   0.2
+  ],
+  [
+   "That's the studio's loss, not his. And Deadline's estimate was lower. A hundred and fifty.",
+   0.2
+  ],
+  [
+   "But here's the twist. Cruise just got a Golden Globe nomination for it.",
+   0.25
+  ],
+  [
+   "So, flop? Or future classic?",
+   1.1
+  ]
+ ]
+}
