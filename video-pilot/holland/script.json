@@ -1,0 +1,13 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "say": {"holland": "HH AA L AH N D"},
+ "lines": [
+  ["Tom Holland could make a hundred million dollars from one Spider-Man movie.", 0.25],
+  ["That's what's being reported. And here's how.", 0.25],
+  ["His base pay is reportedly at least twenty million. Double what he got last time.", 0.3],
+  ["The rest is bonuses. The more tickets it sells, the more he makes.", 0.3],
+  ["And it sold a lot. Two and a half billion dollars.", 0.3],
+  ["It's the biggest movie of the year. And those bonuses? Reportedly, there's no limit.", 1.3]
+ ]
+}
