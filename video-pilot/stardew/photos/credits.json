@@ -1,0 +1,38 @@
+{
+ "barone": {
+  "file": "Hackfort 2019 - Conversations with Eric Barone 09.jpg",
+  "size": [
+   5040,
+   3360
+  ],
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Treefort Music Fest",
+  "about": "Conversations with the maker of Stardew Valley, Eric Barone at Hackfort 2019.",
+  "page": "https://commons.wikimedia.org/wiki/File:Hackfort_2019_-_Conversations_with_Eric_Barone_09.jpg"
+ },
+ "laptop": {
+  "file": "Hackfort 2019 - Developing Stardew Valley with Eric Barone 04.jpg",
+  "size": [
+   6240,
+   4160
+  ],
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Treefort Music Fest",
+  "about": "\"Developing Stardew Valley\" panel with game developer Eric Barone at Hackfort 2019.",
+  "page": "https://commons.wikimedia.org/wiki/File:Hackfort_2019_-_Developing_Stardew_Valley_with_Eric_Barone_04.jpg"
+ },
+ "booth": {
+  "file": "Stardew Valley (29483758292).jpg",
+  "size": [
+   5472,
+   3648
+  ],
+  "licence": "CC BY-SA 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "Zak",
+  "about": "Stardew Valley",
+  "page": "https://commons.wikimedia.org/wiki/File:Stardew_Valley_(29483758292).jpg"
+ }
+}

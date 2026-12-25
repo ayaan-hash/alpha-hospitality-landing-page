@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.05,
+ "say": {"stardew": "S T AA R D UW", "berone": "B ER OW N"},
+ "lines": [
+  ["One person made this game. It sold fifty million copies.", 0.3],
+  ["It's called Stardew Valley. A quiet little game about running a farm.", 0.25],
+  ["Eric Berone drew it. Coded it. Wrote the story. And even the music.", 0.3],
+  ["It took more than four years.", 0.2],
+  ["He started it partly to practise coding, so he could get a job.", 0.3],
+  ["Ten years later, people are still buying it.", 0.3],
+  ["He never needed that job.", 1.4]
+ ]
+}
