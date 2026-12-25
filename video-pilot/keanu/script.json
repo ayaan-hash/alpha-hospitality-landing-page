@@ -1,0 +1,15 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "say": {"keanu": "K IY AA N UW", "rolex": "R OW L EH K S", "rolexes": "R OW L EH K S IH Z", "harley": "HH AA R L IY", "davidsons": "D EY V IH D S AH N Z", "submariner": "S AH B M ER IY N ER"},
+ "lines": [
+  ["Keanu Reeves gave his stunt team Rolex watches.", 0.2],
+  ["Each one was reportedly worth around ten thousand dollars.", 0.25],
+  ["They had just finished filming John Wick four.", 0.2],
+  ["He gave them to four stunt performers, at a dinner in Paris.", 0.25],
+  ["And each one was engraved, with a personal thank you.", 0.25],
+  ["It wasn't the first time, either.", 0.2],
+  ["On the Matrix movies, he reportedly gave his stunt team Harley-Davidsons.", 0.3],
+  ["Most people send a thank you card. Keanu gets it engraved.", 1.3]
+ ]
+}
