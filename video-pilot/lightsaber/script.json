@@ -1,0 +1,16 @@
+{
+ "voice": "am_michael",
+ "speed": 1.17,
+ "say": {"skywalker": "S K AY W AO K ER", "skywalker's": "S K AY W AO K ER Z", "lightsaber": "L AY T S EY B ER", "hamill": "HH AE M AH L", "vader": "V EY D ER", "vader's": "V EY D ER Z"},
+ "lines": [
+  ["Luke Skywalker's lightsaber sold for three point seven five million dollars.", 0.2],
+  ["It's a real movie prop, built from an old camera flash.", 0.15],
+  ["Mark Hamill used it in The Empire Strikes Back, when Luke loses his hand.", 0.15],
+  ["Bidding started at one million.", 0.2],
+  ["And it set a record for a Star Wars prop used on screen.", 0.2],
+  ["The old record? Darth Vader's lightsaber.", 0.2],
+  ["So Luke finally beat his dad.", 0.35],
+  ["For about four months. Then a Vader lightsaber sold for almost five million.", 0.3],
+  ["Dad wins. Again.", 0.6]
+ ]
+}
