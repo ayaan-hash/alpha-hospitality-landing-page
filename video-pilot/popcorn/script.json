@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "say": {"regal": "R IY G AH L", "collectible": "K AH L EH K T AH B AH L", "merch": "M ER CH", "popcorn": "P AA P K AO R N"},
+ "lines": [
+  ["This popcorn bucket costs eighty-eight dollars.", 0.15],
+  ["It's a statue of Doctor Doom. That holds popcorn.", 0.2],
+  ["And it was the top-selling collectible at a cinema chain called Regal.", 0.2],
+  ["In four days, Regal sold seven point eight million dollars of movie merch.", 0.25],
+  ["Its old record? Four point eight. For a whole week.", 0.25],
+  ["This year, popcorn buckets could be a hundred million dollar business.", 0.25],
+  ["People used to buy popcorn for the movie. Now some buy the ticket for the bucket.", 1.1]
+ ]
+}
