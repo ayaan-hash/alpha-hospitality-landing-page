@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "say": {"barbie": "B AA R B IY"},
+ "lines": [
+  ["Did the Barbie movie really use up the world's pink paint?", 0.2],
+  ["Its designer said the world ran out of pink.", 0.2],
+  ["And the paint company said: they did clean us out.", 0.25],
+  ["But here's the catch. That paint was already running low.", 0.5],
+  ["A freeze in Texas had damaged the ingredients. Barbie took what was left.", 0.55],
+  ["It didn't matter. The story went around the world. For free.", 0.5],
+  ["Barbie made one point four billion dollars. And its best ad was a can of paint.", 1.2]
+ ]
+}
