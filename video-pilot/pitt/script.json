@@ -1,0 +1,15 @@
+{
+ "voice": "am_michael",
+ "speed": 1.17,
+ "say": {"cliff": "K L IH F", "netflix": "N EH T F L IH K S", "fincher": "F IH N CH ER", "pitt": "P IH T", "oscar": "AO S K ER"},
+ "lines": [
+  ["Brad Pitt played the same character twice. And his reported pay went from ten million, to forty.", 0.25],
+  ["The first time, he was Cliff Booth, in Once Upon a Time in Hollywood.", 0.25],
+  ["He reportedly took a pay cut. Ten million dollars, up front.", 0.2],
+  ["And he won an Oscar.", 0.35],
+  ["Then Netflix made a movie all about Cliff.", 0.25],
+  ["This time? Reportedly forty million. But that's for acting, and producing.", 0.3],
+  ["The director, David Fincher, reportedly got twenty.", 0.3],
+  ["So, would you play the same part twice?", 1.2]
+ ]
+}
