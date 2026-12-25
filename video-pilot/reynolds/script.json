@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.18,
+ "say": {"reynolds": "R EH N AH L D Z", "deadpool": "D EH D P UW L", "t": "T IY"},
+ "lines": [
+  ["Ryan Reynolds may have made three hundred million dollars from one deal. And it wasn't a movie.", 0.2],
+  ["It was a phone company. Mint Mobile.", 0.2],
+  ["He reportedly owned about a quarter of it. And he starred in the ads himself.", 0.2],
+  ["Then T-Mobile agreed to buy its parent company, for up to one point three five billion dollars.", 0.2],
+  ["His share? An estimated three hundred million.", 0.25],
+  ["He'd done it before, too. The gin brand he part-owned went for up to six hundred and ten million.", 0.25],
+  ["So, is Deadpool his side job?", 0.8]
+ ]
+}
