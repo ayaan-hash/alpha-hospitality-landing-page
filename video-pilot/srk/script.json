@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "say": {"shah": "SH AA", "khan's": "K AA N Z", "khan": "K AA N", "crore": "K R AO R", "juh": "JH AH", "wahn": "W AA N"},
+ "lines": [
+  ["Shah Rook Khan's new movie made about forty-seven crore rupees. In one day.", 0.25],
+  ["That's about five million dollars, just in India.", 0.25],
+  ["The movie is King. It opened on December twenty-fourth.", 0.25],
+  ["And it wasn't cheap. It reportedly cost around four hundred crore to make.", 0.25],
+  ["Now, the number to beat. His film Juh-wahn opened to about seventy-five crore.", 0.25],
+  ["So King started slower. But it's still his third biggest opening day ever.", 0.3],
+  ["Can King catch up?", 1.3]
+ ]
+}
