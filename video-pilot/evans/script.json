@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "say": {"avengers": "AH V EH N JH ER Z"},
+ "lines": [
+  ["Captain America is back. And he reportedly costs Marvel forty million dollars.", 0.25],
+  ["That's what Chris Evans is said to be getting, for two Avengers movies.", 0.25],
+  ["Now guess his pay for the first Captain America.", 0.45],
+  ["Reportedly, three hundred thousand dollars.", 0.4],
+  ["That movie sold about three hundred and seventy million dollars in tickets.", 0.25],
+  ["So his new deal is reportedly more than a hundred times bigger.", 0.35],
+  ["Marvel hasn't confirmed it. But would you say no?", 1.2]
+ ]
+}
