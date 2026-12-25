@@ -1,0 +1,16 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "say": {"zendaya's": "Z EH N D EY AH Z", "odyssey": "AA D AH S IY", "dune": "D UW N"},
+ "lines": [
+  ["Zendaya's movies made over four billion dollars this year.", 0.15],
+  ["And that's before you count Dune.", 0.2],
+  ["Spider-Man made two and a half billion.", 0.15],
+  ["The Odyssey, one point eight billion.", 0.15],
+  ["The Drama added over a hundred million more.", 0.2],
+  ["Then, in December, Dune: Part Three opened to about a hundred and eighty million.", 0.2],
+  ["That's four movies in one year.", 0.2],
+  ["And that's ticket sales, for films with huge casts. Not her pay.", 0.25],
+  ["But can you name an actor who had a bigger year?", 1.2]
+ ]
+}
