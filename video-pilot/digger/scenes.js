@@ -33,7 +33,6 @@ const list = [
     for (let m = 0; m <= 250; m += 25) { const y = y0 + m * PX; if (y > 420 && y < 1700 && m) { g.fillStyle = PAPER; g.fillRect(760, y - 3, 50, 6); text('−$' + m + 'M', 830, y + 15, 44, { font: 'mono', alpha: m <= v ? 1 : .35 }); } }
     line([['could', 1.8, { ...it, box: INK, color: SUN }], ['lose', 2.02, { box: INK }]], 540, 330, 150, t, .3);
     if (t > 2.3) slab('−$' + Math.round(v) + 'M', 540, 790, 236, FLAG, -.02, PAPER, t > 3.81 ? pop(t, 3.81) : 1);
-    line([['million', 3.81, wb], ['dollars', 4.2, wb]], 395, 1000, 98, t, .4);
     if (t > 3.95) { note('Variety’s estimate, not a final figure', 1440); }
   }],
   [5, t => { // It's called Digger.
@@ -80,7 +79,6 @@ const list = [
       if (e > 200) slab('$' + v + 'M', x + 180, y0 + e - 70, 116, i ? '#1f6fd6' : FLAG, 0, PAPER, i ? pop(t, 21.95) : 1); if (e > 5 && t < a + .5) crumbs(x + 180, y0 + e, 240, t, 12); });
     line([['And', 19.61, ink], ['Deadline’s', 19.77, ink]], 540, 230, 104, t); line([['estimate', 20.33, ink], ['was', 20.75, ink], ['lower', 20.97, { ...it, color: '#b3150a' }]], 540, 355, 104, t); note('Both are estimates, from October 2026', 1530);
     if (t < 21.6) for (let i = 0; i < 1; i++) text('?', 790, y0 + 330, 300, { font: 'num', align: 'center', alpha: .35 + .35 * (Math.floor(t * 5) % 2) });
-    line([['a', 21.75], ['hundred', 21.8], ['and', 22.21], ['fifty', 22.33]], 790, 1250, 58, t, .26);
   }],
   [23, t => { // But here's the twist.
     const u = t - 23; fill(NIGHT); g.save(); g.globalAlpha = .95; const z = 1.02 + u * .04; g.drawImage(tone.bw, 540 - 640 * z, 1000 - 960 * z, 1280 * z, 1921 * z); g.restore(); g.fillStyle = ramp(1050, 1560, 'rgba(27,16,70,0)', 'rgba(27,16,70,1)'); g.fillRect(0, 1050, W, 870);
