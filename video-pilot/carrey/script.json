@@ -1,0 +1,15 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "say": {"carrey": "K EH R IY", "oprah": "OW P R AH", "ventura": "V EH N CH UH R AH"},
+ "lines": [
+  ["Jim Carrey was broke. So he wrote himself a check for ten million dollars.", 0.2],
+  ["For acting services rendered, he told Oprah.", 0.2],
+  ["He dated it Thanksgiving, nineteen ninety-five. And kept it in his wallet.", 0.15],
+  ["Where it slowly fell apart.", 0.3],
+  ["Then, in one year: Ace Ventura, The Mask, and Dumb and Dumber.", 0.2],
+  ["And just before that date, he says, he found out he was making ten million dollars.", 0.25],
+  ["The directors of Dumb and Dumber put his pay at seven.", 0.95],
+  ["Still. What would you write on yours?", 1.4]
+ ]
+}

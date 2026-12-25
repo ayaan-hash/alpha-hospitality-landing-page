@@ -1,0 +1,74 @@
+{
+ "paris": {
+  "file": "Jim Carrey.jpg",
+  "size": [
+   2378,
+   2379
+  ],
+  "licence": "CC BY-SA 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "Jean-François Gornet",
+  "about": "A la cinémathèque de Paris, lors de la présentation du film \"I love you Philip Morris\"",
+  "page": "https://commons.wikimedia.org/wiki/File:Jim_Carrey.jpg"
+ },
+ "slab": {
+  "file": "Jim Carrey - Grauman's Chinese Theatre (3100300728).jpg",
+  "size": [
+   3072,
+   2304
+  ],
+  "licence": "CC BY-SA 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "Olivier Bruchez from Lausanne, Switzerland",
+  "about": "Jim Carrey.",
+  "page": "https://commons.wikimedia.org/wiki/File:Jim_Carrey_-_Grauman%27s_Chinese_Theatre_(3100300728).jpg"
+ },
+ "cannes": {
+  "file": "Jim Carrey Cannes 2009.jpg",
+  "size": [
+   445,
+   604
+  ],
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Georges Biard",
+  "about": "Jim Carrey at the Cannes film festival",
+  "page": "https://commons.wikimedia.org/wiki/File:Jim_Carrey_Cannes_2009.jpg"
+ },
+ "premiere": {
+  "file": "Jim Carrey 2008.jpg",
+  "size": [
+   849,
+   1155
+  ],
+  "licence": "CC BY-SA 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "Ian Smith from London, England",
+  "about": "Jim Carrey, Yes Man premiere, 2008",
+  "page": "https://commons.wikimedia.org/wiki/File:Jim_Carrey_2008.jpg"
+ },
+ "oprah": {
+  "file": "Oprah Winfrey 1997.jpg",
+  "size": [
+   634,
+   844
+  ],
+  "licence": "CC BY-SA 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "John Mathew Smith &amp; www.celebrity-photos.com from Laurel  Maryland, USA",
+  "about": "Wash D.C. Kennedy center 1997",
+  "page": "https://commons.wikimedia.org/wiki/File:Oprah_Winfrey_1997.jpg"
+ },
+ "madrid": {
+  "file": "Jim-Carrey-2008 (cropped).jpg",
+  "size": [
+   1636,
+   1800
+  ],
+  "licence": "CC BY-SA 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "author": "Noemi Nuñez",
+  "about": "Jim Carrey, Premios 40 Principales Palacio de los Deportes, 12.12.08 Madrid, Espana",
+  "page": "https://commons.wikimedia.org/wiki/File:Jim-Carrey-2008_(cropped).jpg"
+ }
+}
