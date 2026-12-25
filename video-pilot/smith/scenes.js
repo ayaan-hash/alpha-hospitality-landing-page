@@ -73,7 +73,7 @@ const scenes = [
   [7, t => { // So he made Wild Wild West instead.
     const u = t - 7; flat('#f7dfae'); half(RD, 200, -60, 720, .35); pic(tone.valley, 1.95 + u * .02, 640, 160, 540, 1000);
     g.fillStyle = '#5a0f0a'; g.fillRect(0, 1700, W, 220);
-    [['WILD', 7.6, 530], ['WILD', 8.07, 780], ['WEST', 8.57, 1030]].forEach(([s, a, y]) => big(s, 60, y, 268, t, a, { color: RD, align: 'left' }));
+    [['WILD', 7.6, 520], ['WILD', 8.07, 750], ['WEST', 8.57, 980]].forEach(([s, a, y]) => big(s, 60, y, 236, t, a, { color: RD, align: 'left' }));
     person('tk4', 862 + 420 * (1 - out(prog(t, 7, .35))), 560, 135); slab(1590, IK, 10);
     line([['So', 7.18, kb], ['he', 7.32, kb], ['made', 7.38, kb]], 340, 250, 84, t, .42); line([['instead', 8.86, kb]], 260, 1240, 100, t);
     note('Monument Valley. Stock photo', 1680, PA, 28);
