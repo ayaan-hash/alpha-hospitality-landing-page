@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.16,
+ "say": {"radcliffe": "R AE D K L IH F", "reportedly": "R IY P AO R T IH D L IY", "hbo": "EY CH B IY OW", "potter": "P AA T ER"},
+ "lines": [
+  ["Daniel Radcliffe reportedly got one million pounds for the first Harry Potter movie.", 0.25],
+  ["By the sixth one? Reportedly, fifteen million.", 0.3],
+  ["And now, there's a new Harry Potter. A TV series, on HBO.", 0.25],
+  ["The first season reportedly cost about two hundred million dollars.", 0.25],
+  ["That's eight episodes. Around twenty-five million each.", 0.3],
+  ["The first movie cost about a hundred and twenty-five million. For the whole thing.", 0.35],
+  ["So, are you watching the new one? Or sticking with the old?", 0.7]
+ ]
+}
