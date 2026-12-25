@@ -1,0 +1,47 @@
+{
+ "voice": "am_michael",
+ "speed": 1.17,
+ "say": {
+  "stallone": "S T AH L OW N",
+  "sylvester": "S IH L V EH S T ER",
+  "script": "S K R IH P T"
+ },
+ "lines": [
+  [
+   "Sylvester Stallone was so broke, he says he sold his dog for forty dollars.",
+   0.2
+  ],
+  [
+   "His way out? A script he wrote. Rocky.",
+   0.2
+  ],
+  [
+   "Hollywood wanted the script. But not him.",
+   0.2
+  ],
+  [
+   "He says the offers went as high as three hundred and sixty thousand dollars. He still said no.",
+   0.2
+  ],
+  [
+   "He'd only sell it if he played Rocky.",
+   0.2
+  ],
+  [
+   "They finally agreed, reportedly for a lot less money.",
+   0.2
+  ],
+  [
+   "It won Best Picture.",
+   0.25
+  ],
+  [
+   "And the dog? Stallone says he bought him back. Some people dispute that story.",
+   0.15
+  ],
+  [
+   "But that dog really is in the movie.",
+   1.0
+  ]
+ ]
+}
