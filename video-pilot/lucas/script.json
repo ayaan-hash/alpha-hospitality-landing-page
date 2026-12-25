@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "say": {"lucasfilm": "L UW K AH S F IH L M"},
+ "lines": [
+  ["George Lucas reportedly passed up half a million dollars. It helped make him a billionaire.", 0.2],
+  ["Before Star Wars came out, he could have asked for a much bigger fee.", 0.2],
+  ["Instead, he took rights the studio reportedly saw little value in.", 0.25],
+  ["The sequels. And the toys.", 0.3],
+  ["Star Wars toys and other products went on to sell billions.", 0.2],
+  ["And in twenty twelve, he sold his whole company to Disney. For about four billion dollars.", 0.35],
+  ["Best trade ever?", 1.4]
+ ]
+}
