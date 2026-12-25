@@ -96,7 +96,7 @@ const scenes = [
     const u = t - 18.5, hit = t >= 19.76; hit ? rays(t, RUST, '#e4632a', 540, 900) : fill(BROWN);
     if (!hit) { line([['This', 18.52, { font: 'bold' }], ['time?', 18.71, { font: 'bold', color: MUST }]], 540, 420, 210, t, .24); } else slam('$40M', 540, 510, 385, t, 19.76, { color: CREAM, drop: BRICK });
     pic(img.p2026a, 1.28 + u * .02, ...HEAD.p2026a, 540, 935); base(1240, BRICK);
-    line([['Reportedly', 19.23, mb], ['forty', 19.76, cb], ['million', 20.11, cb]], 540, 1430, 98, t, .42); if (hit) note('Reported by Puck, spring 2026. Not confirmed.', 1515, { alpha: 1 }); note('Photo (2026): Mario A. P., CC BY-SA 4.0');
+    line([['Reportedly', 19.23, mb]], 540, 1430, 120, t, .42); if (hit) note('Reported by Puck, spring 2026. Not confirmed.', 1515, { alpha: 1 }); note('Photo (2026): Mario A. P., CC BY-SA 4.0');
   }],
   [20.75, t => { // But that's for acting, and producing.
     fill(CREAM); const ink = { color: BROWN }, b = 1300, un = 136; line([['But', 20.89, ink], ["that's", 21.02, ink], ['for', 21.28, ink]], 540, 310, 110, t); line([['acting', 21.45, { box: RUST, color: CREAM }], ['+', 21.91, ink], ['producing', 22.03, { box: SEA, color: CREAM }]], 540, 450, 104, t, .4);
