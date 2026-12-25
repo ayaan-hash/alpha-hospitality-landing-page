@@ -1,0 +1,15 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "say": {"sandler": "S AE N D L ER", "wahlberg": "W AO L B ER G", "johansson": "JH OW HH AE N S AH N", "netflix": "N EH T F L IH K S", "forbes": "F AO R B Z"},
+ "lines": [
+  ["The highest-paid actor of twenty twenty-five isn't Tom Cruise. It's Adam Sandler.", 0.2],
+  ["Forbes estimates he made forty-eight million dollars that year.", 0.25],
+  ["Tom Cruise? Forty-six.", 0.3],
+  ["Mark Wahlberg came third, and Scarlett Johansson fourth.", 0.3],
+  ["So how does Sandler do it? Netflix.", 0.35],
+  ["Forbes points to his long-term deal there.", 0.2],
+  ["It pays him every year, no matter what movie he puts out.", 0.35],
+  ["Did you have him at number one?", 1.6]
+ ]
+}
