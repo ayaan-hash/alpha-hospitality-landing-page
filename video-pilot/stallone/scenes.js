@@ -83,8 +83,8 @@ const scenes = [
   [10.25, t => { // He says the offers went as high as $360,000.
     const u = t - 10.25, p = t < 12.08 ? .42 * prog(t, 10.7, 1.3) : .42 + .58 * inout(prog(t, 12.08, 1.5)), v = Math.round(20 + 340 * p) * 1000, pay = '$' + v.toLocaleString('en-US'), pw = 880 * Math.min(1, measure(pay, 100, 'bold') / measure('$360,000', 100, 'bold')); fill(PINE); wide(tone.cash, 1.15, 700, 1100, t, 10.25, .03); dotfade(1200, 1900, '#0c2a20');
     g.fillStyle = CREAM; g.save(); g.translate(540, 410); g.rotate(-.025); g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 40; g.fillRect(-500, -190, 1000, 380); g.shadowColor = 'transparent'; g.strokeStyle = INKY; g.lineWidth = 6; g.strokeRect(-478, -168, 956, 336);
-    text('TOP OFFER, HE SAYS', 0, -98, 50, { font: 'bold', color: INKY, align: 'center' }); poster(pay, -pw / 2, 78, pw, 150, OX, { k: punch(t, 13.6, .08) }); text('Other reports: $150,000 to $300,000', 0, 148, 36, { font: 'bold', color: INKY, align: 'center' }); g.restore();
-    who('s12', .84 + u * .008, 695, 900, 520, 1330); band('2012', 910, 800, 50, MUST, INKY, .05); small('Photo: Gage Skidmore, CC BY-SA 3.0');
+    text(t < 13.58 ? 'THE OFFERS, HE SAYS' : 'TOP OFFER, HE SAYS', 0, -106, 50, { font: 'bold', color: INKY, align: 'center' }); poster(pay, -pw / 2, 64, pw, 144, OX, { k: punch(t, 13.6, .08) }); text('Other reports: $150,000 to $300,000', 0, 148, 36, { font: 'bold', color: INKY, align: 'center' }); g.restore();
+    who('s12', .84 + u * .008, 695, 900, 520, 1330); foot(1430, 1640, '#0c2a20'); band('2012', 910, 800, 50, MUST, INKY, .05); small('Photo: Gage Skidmore, CC BY-SA 3.0');
   }],
   [14.5, t => { // He still said no.
     const u = t - 14.5, hit = t >= 15.2; rays(hit ? OX : MUST, hit ? '#9c1814' : '#e8a51f', 540, 900, t); dotfade(1300, 1960, hit ? DEEP : '#b9691a');
