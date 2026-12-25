@@ -1,0 +1,15 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "say": {"damon": "D EY M AH N", "avatar": "AE V AH T AA R", "bourne": "B AO R N", "cameron": "K AE M R AH N"},
+ "lines": [
+  ["Matt Damon says he turned down Avatar. And a ten percent cut.", 0.25],
+  ["The movie made almost three billion dollars.", 0.25],
+  ["Some reports say his cut could have been two hundred and fifty million.", 0.25],
+  ["He says you will never meet an actor who turned down more money.", 0.3],
+  ["So why say no? He says he was busy with a Bourne movie.", 0.3],
+  ["But James Cameron, who made Avatar, tells it differently.", 0.25],
+  ["He says they talked, but Damon was never offered the part.", 0.35],
+  ["So, who do you believe?", 1.6]
+ ]
+}
