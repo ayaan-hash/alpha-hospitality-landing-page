@@ -1,0 +1,43 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "say": {
+  "deena": "D IY N AH",
+  "menzelle": "M EH N Z EH L",
+  "gad": "G AE D"
+ },
+ "lines": [
+  [
+   "Did Anna from Frozen really get sixty million dollars?",
+   0.2
+  ],
+  [
+   "The Wrap reported deals worth over sixty million each, for Kristen Bell, a Deena Menzelle, and Josh Gad.",
+   0.2
+  ],
+  [
+   "That's for two movies, Frozen three and Frozen four, bonuses included.",
+   0.25
+  ],
+  [
+   "Then someone asked Kristen Bell. Her answer?",
+   0.15
+  ],
+  [
+   "Didn't it sound absurd when you read it?",
+   0.3
+  ],
+  [
+   "She said, that's somebody making a lot of things up.",
+   0.25
+  ],
+  [
+   "She didn't give her own number. But does it pay very well? She said yes.",
+   0.3
+  ],
+  [
+   "So, what's your guess?",
+   0.9
+  ]
+ ]
+}
