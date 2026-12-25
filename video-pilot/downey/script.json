@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "say": {"endgame": "EH N D G EY M", "downey": "D AW N IY", "jr": "JH UW N Y ER", "reportedly": "R IY P AO R T AH D L IY"},
+ "lines": [
+  ["Iron Man reportedly paid Robert Downey Junior just five hundred thousand dollars.", 0.2],
+  ["The movie made five hundred and eighty-five million.", 0.25],
+  ["So his next deals got smarter. He took a slice of the money.", 0.25],
+  ["Endgame reportedly paid him seventy-five million. Most of it from that slice.", 0.25],
+  ["Now he's back, as the villain. For two movies, reportedly well over eighty million.", 0.25],
+  ["Plus private jets, and his own trailer camp.", 0.25],
+  ["Iron Man built the suit. Downey built the deal.", 0.6]
+ ]
+}
