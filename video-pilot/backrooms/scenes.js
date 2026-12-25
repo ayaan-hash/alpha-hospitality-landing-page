@@ -102,7 +102,7 @@ const scenes = [
       slam(t, 12.65, 540, 660, () => tall('A24', 0, 0, 860, 330, LAMP)); man(img.kp3, 540, 720 + 900 * (1 - out(prog(t, 13.2, .35))), 880 + u * 12, { shadow: 'rgba(0,0,0,.8)' }); floor(1300, 1620);
       line([['Then', 12.56]], 540, 270, 96, t); line([['gave', 13.33, lb], ['him', 13.62, lb], ['a', 13.74, lb], ['movie', 13.77, { ...lb, font: 'serif', k: 1.15 }]], 540, 1480, 112, t, .4); note(KP); return; }
     const d = 3.4 - 1.5 * out(prog(t, 14.6, 1.1)) - (t - 14.6) * .06; hall({ pz: 20 - d, end: 20 }); onWall(d, () => { if (t >= 15.37) tall('$10M', 0, 230, 1300, 480, WINE); else text('?', 0, 170, 520, { font: 'bold', align: 'center', color: WINE }); });
-    line([['It', 14.65, db], ['cost', 14.76, db], ['about', 15.06, db]], 540, 400, 116, t, .4); line([['ten', 15.37, lb], ['million', 15.66, lb], ['dollars', 16.04, lb]], 540, 1395, 112, t, .4); if (t > 15.37) tag('reported budget', 540, 1512, 58, WINE); note('Drawn corridor');
+    line([['It', 14.65, db], ['cost', 14.76, db], ['about', 15.06, db]], 540, 400, 116, t, .4); if (t >= 15.37) tag('reported budget', 540, 1420, 104, LAMP, DARK); note('Drawn corridor');
   }],
   [17, t => { // It opened to a hundred and eighteen million, worldwide.
     const u = t - 17;
@@ -112,7 +112,7 @@ const scenes = [
     const base = 1330, un = 6.6, p = out(prog(t, 18.73, .5)), h = 118 * un * p; g.fillStyle = 'rgba(90,60,0,.35)'; g.fillRect(0, base, W, H - base); g.fillStyle = '#8d6a24'; g.fillRect(0, base, W, 16);
     g.fillStyle = DARK; g.fillRect(110, base - 10 * un, 300, 10 * un); text('$10M', 260, base - 90, 104, { font: 'bold', align: 'center', color: DARK }); g.fillStyle = WINE; g.fillRect(480, base - h, 490, h); if (p > .5) { tall('$118M', 725, base - h + 230, 440, 180, '#ffd84a'); text('opening', 725, base - h + 320, 72, { font: 'bold', align: 'center', color: LAMP }); text('weekend', 725, base - h + 396, 72, { font: 'bold', align: 'center', color: LAMP }); }
     text('budget', 260, base + 85, 62, { font: 'bold', align: 'center', color: DARK }); text('tickets sold', 725, base + 85, 62, { font: 'bold', align: 'center', color: DARK });
-    line([['million,', 18.73, db], ['worldwide', 19.41, wn]], 540, 420, 116, t, .4); note('Budget as reported. Opening weekend ticket sales', 1500, { color: DARK });
+    line([['worldwide', 19.41, wn]], 540, 420, 130, t, .4); note('Budget as reported. Opening weekend ticket sales', 1500, { color: DARK });
   }],
   [20.5, t => { // That made him the youngest director ever to open a movie at number one in North America.
     const u = t - 20.5;
