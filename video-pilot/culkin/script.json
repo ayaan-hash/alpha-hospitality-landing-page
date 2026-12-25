@@ -1,0 +1,38 @@
+{
+ "voice": "am_michael",
+ "speed": 1.2,
+ "say": {
+  "macaulay": "M AH K AO L IY",
+  "culkin": "K AH L K IH N"
+ },
+ "lines": [
+  [
+   "The kid from Home Alone got one of the craziest pay rises in Hollywood.",
+   0.15
+  ],
+  [
+   "For the first movie, Macaulay Culkin reportedly got about a hundred and ten thousand dollars.",
+   0.2
+  ],
+  [
+   "Then it sold more than four hundred and seventy million dollars in tickets.",
+   0.2
+  ],
+  [
+   "So for Home Alone two, his pay reportedly went up. To four and a half million.",
+   0.3
+  ],
+  [
+   "That's about forty times as much. And he was only eleven when filming began.",
+   0.2
+  ],
+  [
+   "At the time, it was reportedly the most ever paid to a child actor.",
+   0.2
+  ],
+  [
+   "What would you have bought at eleven?",
+   1.1
+  ]
+ ]
+}
