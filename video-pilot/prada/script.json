@@ -1,0 +1,50 @@
+{
+ "voice": "am_michael",
+ "speed": 1.17,
+ "say": {
+  "prada": "P R AA D AH",
+  "hathaway": "HH AE TH AH W EY",
+  "streep": "S T R IY P",
+  "meryl": "M EH R AH L",
+  "reportedly": "R IY P AO R T IH D L IY",
+  "favored": "F EY V ER D"
+ },
+ "lines": [
+  [
+   "Meryl Streep, Anne Hathaway and Emily Blunt reportedly got the exact same pay.",
+   0.15
+  ],
+  [
+   "Twelve and a half million dollars. Each.",
+   0.2
+  ],
+  [
+   "It was for The Devil Wears Prada two.",
+   0.15
+  ],
+  [
+   "The trick has a name: favored nations. Nobody gets a better deal than anyone else.",
+   0.2
+  ],
+  [
+   "And there are reportedly bonuses, if the movie does well.",
+   0.15
+  ],
+  [
+   "It did. Nearly seven hundred million dollars in tickets.",
+   0.2
+  ],
+  [
+   "So each could reportedly make more than twenty million.",
+   0.2
+  ],
+  [
+   "For the first film, Streep says she asked for double. And got it.",
+   0.2
+  ],
+  [
+   "Would you ask for double?",
+   0.95
+  ]
+ ]
+}
