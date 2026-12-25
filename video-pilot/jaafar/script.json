@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "say": {"jafar": "JH AA F AA R", "biopic": "B AY OW P IH K", "oppenheimer": "AA P AH N HH AY M ER"},
+ "lines": [
+  ["His first movie made a billion dollars.", 0.3],
+  ["This is Jafar Jackson. Michael Jackson's nephew.", 0.25],
+  ["He'd never acted in a film before. And he got the lead. Playing his uncle.", 0.3],
+  ["The movie is called Michael. And it sold more than one billion dollars in tickets.", 0.3],
+  ["No biopic had ever done that.", 0.25],
+  ["It passed Oppenheimer, at about nine hundred seventy-five million.", 0.3],
+  ["Best movie debut ever?", 1.6]
+ ]
+}
