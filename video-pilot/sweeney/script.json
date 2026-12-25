@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "say": {"sweeney's": "S W IY N IY Z", "sydney": "S IH D N IY", "housemaid": "HH AW S M EY D"},
+ "lines": [
+  ["Sydney Sweeney's movie pay reportedly almost quadrupled. After one surprise hit.", 0.25],
+  ["For Anyone But You, she reportedly got two million dollars up front.", 0.2],
+  ["The movie cost about twenty-five million. And sold about two hundred and twenty million in tickets.", 0.25],
+  ["So for The Housemaid, her fee went up. To a reported seven and a half million.", 0.3],
+  ["And that one sold even more. Four hundred million.", 0.25],
+  ["She was an executive producer on both.", 0.2],
+  ["And the sequel is already dated. So what's her price now?", 0.3]
+ ]
+}
