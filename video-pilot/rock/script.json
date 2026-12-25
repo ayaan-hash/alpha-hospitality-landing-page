@@ -1,0 +1,15 @@
+{
+ "voice": "am_michael",
+ "speed": 1.2,
+ "say": {"jumanji": "JH UW M AA N JH IY", "hollywood": "HH AA L IY W UH D", "guinness": "G IH N AH S", "bucks": "B AH K S"},
+ "lines": [
+  ["The Rock says he once had seven dollars to his name.", 0.2],
+  ["He'd just been cut by a football team in Canada.", 0.2],
+  ["So he tried wrestling. And became The Rock.", 0.25],
+  ["Then Hollywood called. For his first lead role, The Scorpion King, he reportedly got five and a half million dollars.", 0.25],
+  ["That set a Guinness World Record for a first starring role.", 0.25],
+  ["Those seven dollars? He named his company after them. Seven Bucks Productions.", 0.25],
+  ["Now he's back, in a new Jumanji.", 0.25],
+  ["Seven bucks. What would you do with it?", 0.8]
+ ]
+}
