@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "say": {"runveer": "R AH N V IH R", "doo": "D UW", "runder": "R AH N D ER", "crore": "K R AO R"},
+ "lines": [
+  ["Two movies. Three thousand two hundred crore rupees.", 0.25],
+  ["That's what Runveer Singh's Doo-runder films made in theaters, worldwide.", 0.25],
+  ["In dollars, that's about three hundred and forty million.", 0.25],
+  ["The first one made about thirteen hundred and fifty crore.", 0.25],
+  ["Then the sequel came out, and made even more. Over eighteen hundred and fifty.", 0.3],
+  ["It's reported to be the first Indian film series ever to pass three thousand crore.", 0.3],
+  ["So which one was better? One, or two?", 1.4]
+ ]
+}
