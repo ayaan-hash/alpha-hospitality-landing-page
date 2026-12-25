@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "say": {"youtuber": "Y UW T UW B ER", "markiplier": "M AA R K IH P L AY ER"},
+ "lines": [
+  ["This YouTuber put a movie in thousands of cinemas. With no Hollywood studio.", 0.2],
+  ["Markiplier paid for Iron Lung himself. About four million dollars.", 0.25],
+  ["At first, only about sixty cinemas were showing it.", 0.2],
+  ["So his fans started calling.", 0.25],
+  ["It opened on more than four thousand screens.", 0.25],
+  ["And it made around fifty million dollars.", 0.3],
+  ["Hollywood spends millions to find an audience. He already had one.", 1.4]
+ ]
+}
