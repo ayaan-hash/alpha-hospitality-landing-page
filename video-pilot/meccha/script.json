@@ -1,0 +1,47 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "say": {
+  "metcha": "M EH CH AH",
+  "chameleon": "K AH M IY L IY AH N",
+  "gta": "JH IY T IY EY"
+ },
+ "lines": [
+  [
+   "This game took two months to make. And it sold twenty million copies.",
+   0.15
+  ],
+  [
+   "It's called Metcha Chameleon. And it costs six dollars.",
+   0.15
+  ],
+  [
+   "It's hide and seek. You paint yourself to match the room, and hope nobody spots you.",
+   0.15
+  ],
+  [
+   "Just two developers made it.",
+   0.15
+  ],
+  [
+   "In under two weeks, it sold seven million.",
+   0.1
+  ],
+  [
+   "By August, twenty million.",
+   0.15
+  ],
+  [
+   "One estimate puts its Steam sales at ninety-three million dollars.",
+   0.15
+  ],
+  [
+   "By one count, only one new game sold more copies this year. GTA six.",
+   0.2
+  ],
+  [
+   "Got two months free?",
+   0.3
+  ]
+ ]
+}
