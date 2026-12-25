@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "say": {"pok": "P OW K EY", "mon": "M AA N"},
+ "lines": [
+  ["This Pokémon card sold for sixteen and a half million dollars.", 0.2],
+  ["You could never buy it in a pack.", 0.2],
+  ["It was a prize, for people who won a drawing contest in Japan.", 0.25],
+  ["Only about forty are believed to exist. And just one has a perfect grade.", 0.25],
+  ["Logan Paul got it in a deal worth five point three million.", 0.25],
+  ["This year, he sold it for three times that.", 0.3],
+  ["It's the most expensive trading card ever auctioned. And it started as a drawing prize.", 1.2]
+ ]
+}
