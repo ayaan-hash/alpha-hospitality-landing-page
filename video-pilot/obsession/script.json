@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "say": {},
+ "lines": [
+  ["This movie cost less than one million dollars. It made over five hundred million.", 0.2],
+  ["It's called Obsession. Its director started on YouTube.", 0.2],
+  ["His first feature cost eight hundred dollars. He put it online for free.", 0.2],
+  ["Then he made Obsession, for about seven hundred and fifty thousand.", 0.2],
+  ["A studio bought it for around fifteen million.", 0.2],
+  ["And its second weekend was even bigger than its first. That almost never happens.", 0.25],
+  ["Eight hundred dollars, to five hundred million.", 1.3]
+ ]
+}
