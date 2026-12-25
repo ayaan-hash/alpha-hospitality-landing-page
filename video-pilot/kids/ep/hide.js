@@ -1,0 +1,18 @@
+import * as K from '../lib.js'; const { S, C, T, put, SPH, mat, pose, duck, creature, host, talk, ease, arc, clamp, mix, hop, sway, shake, pop } = K;
+K.world(); const bs = [K.bush(-1.25, -1.1, 1.05), K.bush(1.3, -1.3, 1.1, '#3fae5c'), K.bush(0, -2.9, 1.25, '#5cc24a')], [dot, rosie, bobby, olive] = [0, 1, 2, 3].map(i => duck(i)), frog = creature(S, { col: '#6fd34a', belly: '#e8ffc2', kind: 'frog' }), burst = K.bursts(), tl = K.grp(S), tm = mat('#ff8dbb', .7); put(tl, SPH, tm, 0, .05, 0, .36); for (const [x, y, h, r] of [[0, .5, .42, 0], [-.2, .42, .36, .5], [.2, .42, .36, -.5]]) put(tl, SPH, tm, x, y, 0, .15, h, .13).rotation.z = r;
+const leaf = ['#49b84e', '#8bdc62', '#ff6f91'];
+K.start(t => {
+  const wig = (a, b) => t > a && t < b ? Math.sin(t * 24) : 0;
+  bs[0].rotation.z = .05 * wig(0, 1.6) + .06 * wig(C.w1, C.w1 + 1.8); bs[1].rotation.z = .07 * wig(C.l2, C.l2 + 2.6); bs[2].rotation.z = .06 * wig(C.l3, C.l3 + 3.4);
+  // Rosie: tail first, then out she pops
+  const r = t - C.r1, tail = t < C.r1; tl.visible = tail; tl.position.set(-1.22, 1.5 + .05 * Math.sin(t * 5), -1.0); tl.rotation.z = .55 * Math.sin(t * 17); pose(rosie, t, tail ? { show: false } : { x: mix(-1.2, -1.45, ease(r / .6)), y: arc(r / .6) * .75 + (r > .6 ? .08 * hop(t) : 0), z: mix(-1.2, .35, ease(r / .6)), flap: r < 1.6 ? 1.7 : .3 + .4 * hop(t), talk: talk('rosie', t), ry: .25, s: .92 });
+  const b = t - C.r2, f = t - C.fall; pose(bobby, t, b < 0 ? { x: 1.3, y: t > C.l2 ? .02 + .08 * Math.sin(t * 6) : -1.2, z: -2.1, s: .92, show: t > C.l2 - .1 } : { x: mix(1.3, 1.35, ease(b / .6)), y: arc(b / .6) * .75, z: mix(-1.4, .3, ease(b / .6)), flap: f < 0 ? 1.4 + .5 * Math.sin(t * 22) : .3 + .3 * hop(t), rz: f < 0 ? clamp(b - .5, 0, 1) * .3 * Math.sin(t * 11) : f < 1 ? 1.35 * Math.min(1, f / .15) * (1 - ease((f - .6) / .35)) : 0, talk: talk('bobby', t), wide: b < 2 ? 1 : 0, s: .92, ry: -.2 });
+  if (bobby.hat) bobby.hat.position.set(0, f > 0 && f < 1.2 ? -.18 : 0, f > 0 && f < 1.2 ? .1 : 0);
+  const q = t - C.r3; pose(frog, t, q < 0 ? { y: t > C.l3 ? .06 + .06 * Math.sin(t * 5) : -1, z: -3.75, show: t > C.l3 - .1 } : { y: arc(q / .7) * .8 + (q > .7 ? .2 * arc(((q - .7) % 1) / .4) : 0), z: mix(-3, -.7, ease(q / .7)), x: .1, talk: talk('frog', t), flap: q < .7 ? 1.6 : .4, sq: q > .7 && q < .85 ? .2 : 0 });
+  const o = t - C.boo; pose(olive, t, { x: mix(1.7, .95, ease(o / .25)), y: mix(-.9, .15, ease(o / .25)) + .08 * hop(t), z: 1.0, flap: 1.8, talk: talk('olive', t), s: .8, show: o > 0, ry: -.5 });
+  const j = t - C.jump, look = t < C.r1 ? [-1.2, .3] : t < C.l2 ? [-.6, .2] : t < C.r2 + 1 ? [1.2, .3] : t < C.r3 ? [0, .8] : [0, 0]; const back = t > C.s1 && t < C.r1 || t > C.l2 && t < C.r2 + .8 || t > C.l3 && t < C.r3 + .5;
+  pose(dot, t, host(t, { x: -.75 * (ease((t - C.fall + .5) / .4) - ease((t - C.l3) / .5)), z: 2.0, s: .78, ry: t < 1.7 ? -.5 : back ? (t > C.l3 ? .15 : t > C.l2 ? .55 : -.55) : 0, look, y: .07 * hop(t) + arc(j / .7) * 1.5, flap: j > 0 && j < .8 ? 1.9 : .3 + .3 * hop(t), wide: j > 0 ? 1 : t < 1.5 ? .7 : 0, rz: arc(j / .7) * .2, sq: j > .7 && j < .85 ? .18 : .05 * (1 - hop(t)) }));
+  burst(t, [[0.05, -1.2, -.6], [C.r1, -1.2, -.6], [C.r2, 1.3, -.8], [C.r3, 0, -2.4]].map(([t0, x, z]) => ({ t0, x, z, y: .7, n: 34, col: leaf, size: 1.1 })));
+  const wide = [0, 3.2, 10, 0, 2.15, -.4], A = [-.6, 2.7, 7.6, -.6, 2.0, -.6], Bc = [.6, 2.7, 7.6, .6, 2.0, -.6], Cc = [0, 3, 8.6, 0, 2.15, -1];
+  K.camera(t, [[0, [-.6, 2.5, 7, -.55, 1.95, -.6]], [C.s1, wide], [C.w1 - .2, A], [C.l2, Bc], [C.fall - .3, wide, .5], [C.l3, Cc], [C.boo, wide, .4], [T - .6, [-.6, 2.5, 7, -.55, 1.95, -.6], .6]]);
+});
