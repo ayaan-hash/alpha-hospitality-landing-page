@@ -43,7 +43,7 @@ function cover(t, a, b, zoom, u) { // opening frame; the last scene echoes it so
 const scenes = [
   [0, t => { // Sydney Sweeney's movie pay reportedly
     cover(t, '$2M', '$7.5M', 1, t); label('reported', 858, 312, 74, CREAM, CHERRY, -.05);
-    line([['Sydney', -1, ib], ["Sweeney's", -1, ib]], t < .83 ? 540 : OFF, 1500, 108, t, .42); line([['movie', .83, ib], ['pay', 1.18, ib]], t >= .83 && t < 1.41 ? 540 : OFF, 1500, 120, t, .42); line([['reportedly', 1.41, ib]], t >= 1.41 ? 540 : OFF, 1500, 120, t);
+    line([['Sydney', -1, ib], ['Sweeney', -1, ib]], t < .83 ? 540 : OFF, 1500, 108, t, .42); line([['movie', .83, ib], ['pay', 1.18, ib]], t >= .83 && t < 1.41 ? 540 : OFF, 1500, 120, t, .42); line([['reportedly', 1.41, ib]], t >= 1.41 ? 540 : OFF, 1500, 120, t);
   }],
   [2.04, t => { // almost quadrupled.
     const u = t - 2.04; rays(-t, BUTTER, '#ffdf83', 900); pop(t, 2.04, 540, 610, () => big('3.75×', 0, 0, 400, { color: CHERRY }), .25);
@@ -66,7 +66,7 @@ const scenes = [
   [10, t => { // The movie cost about twenty-five million.
     const u = t - 10; fill(INK); pic(img.cinema, 2.06 + u * .05, 712, 425, 540, 880); const r = g.createLinearGradient(0, 0, 0, 560); r.addColorStop(0, 'rgba(5,7,10,.9)'); r.addColorStop(1, 'rgba(5,7,10,0)'); g.fillStyle = r; g.fillRect(0, 0, W, 560); g.fillStyle = 'rgba(5,7,10,.55)'; g.fillRect(0, 1200, W, 720);
     line([['The', 10], ['movie', 10.12], ['cost', 10.43], ['about', 10.86]], 540, 345, 104, t);
-    pop(t, t < 11.16 ? 9.6 : 11.16, 540, 900, () => { g.rotate(-.05); shadow(() => ticket(-430, -190, 860, 380, BUTTER, t < 11.16 ? '$ ?' : '$25M', { size: 270 }), 'rgba(0,0,0,.6)', 60, 24); }); line([['million', 11.81, { font: 'serif', k: 1.4 }]], 540, 1330, 130, t); if (t > 11.2) note('Anyone But You, production budget', 1450); note('Stock photo');
+    pop(t, t < 11.16 ? 9.6 : 11.16, 540, 900, () => { g.rotate(-.05); shadow(() => ticket(-430, -190, 860, 380, BUTTER, t < 11.16 ? '$ ?' : '$25M', { size: 270 }), 'rgba(0,0,0,.6)', 60, 24); }); if (t > 11.2) note('Anyone But You, production budget', 1290); note('Stock photo');
   }],
   [12.68, t => { // And sold about two hundred and twenty million in tickets.
     fill(WINE); pic(tone.seats, 2.1, 700, 470, 540, 960); line([['And', 12.68], ['sold', 12.81], ['about', 13.15]], 540, 320, 118, t);
@@ -82,7 +82,7 @@ const scenes = [
   [18.15, t => { // To a reported seven and a half million.
     const u = t - 18.15; rays(t, BUTTER, '#ffdf83', 900); line([['To', 18.15, ink], ['a', 18.35, ink], ['reported', 18.38, { color: CHERRY }]], 540, 315, 118, t);
     const v = lerp(2, 7.5, inout(prog(t, 18.25, .85))); big('$' + v.toFixed(1) + 'M', 540, 685, 365, { color: CHERRY }); sticker('t07', .7 + u * .012, 660, 560, 540, 1000);
-    line([['million', 19.7, { ...rb, font: 'bold' }]], 540, 1500, 124, t); g.fillStyle = CREAM; if (t > 18.5) { g.fillRect(90, 1550, 900, 62); note('Source: The Hollywood Reporter, Oct 2024', 1592, ink); } note('Photo: Jay Dixit, CC BY-SA 4.0', 1840, ink);
+    g.fillStyle = CREAM; if (t > 18.5) { g.fillRect(90, 1550, 900, 62); note('Source: The Hollywood Reporter, Oct 2024', 1592, ink); } note('Photo: Jay Dixit, CC BY-SA 4.0', 1840, ink);
   }],
   [20.5, t => { // And that one sold even more. Four hundred million.
     const u = t - 20.5, base = 1420; rays(-t, SKY, '#a5d3ff', 1100); line([['And', 20.5, ink], ['that', 20.65, ink], ['one', 20.81, ink]], 540, 310, 112, t); line([['sold', 20.94, ink], ['even', 21.33, ink], ['more', 21.62, { ...it, color: CHERRY }]], 540, 440, 118, t);
@@ -91,7 +91,7 @@ const scenes = [
     stack(50, 8.8, CREAM, 20.5, .5); stack(290, 16, CHERRY, 20.95, 1.3); if (t > 20.95) big('$220M', 155, base - 385, 70, { color: INK });
     if (t >= 22.3) pop(t, 22.3, 560, 700, () => shadow(() => big('$400M', 0, 0, 250, { color: CHERRY }), 'rgba(255,255,255,.5)', 30, 0), .25);
     text('Anyone', 155, base + 58, 42, { font: 'bold', align: 'center' }); text('But You', 155, base + 104, 42, { font: 'bold', align: 'center' }); text('The', 395, base + 58, 42, { font: 'bold', align: 'center' }); text('Housemaid', 395, base + 104, 42, { font: 'bold', align: 'center' });
-    line([['million', 22.98, { font: 'serif', k: 1.3, color: BUTTER }]], 790, base + 105, 100, t); note('Worldwide ticket sales, rounded. Not her pay.', 1615); note('Photo: Jay Dixit, CC BY-SA 4.0');
+    note('Worldwide ticket sales, rounded. Not her pay.', 1615); note('Photo: Jay Dixit, CC BY-SA 4.0');
   }],
   [23.75, t => { // She was an executive producer on both.
     const u = t - 23.75; rays(t, CHERRY, '#dd2350', 860); line([['She', 23.75], ['was', 23.93], ['an', 24.12]], 540, 290, 104, t); line([['executive', 24.21, { font: 'serif', color: BUTTER }], ['producer', 24.85, { font: 'serif', color: BUTTER }]], 540, 440, 140, t, .2);
