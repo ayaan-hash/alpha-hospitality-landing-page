@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.16,
+ "say": {"keanu": "K IY AA N UW", "reeves": "R IY V Z", "matrix": "M EY T R IH K S"},
+ "lines": [
+  ["Will Smith said no to The Matrix.", 0.2],
+  ["He says the directors' big pitch was stopping in the middle of a jump.", 0.15],
+  ["He wasn't sold. So he made Wild Wild West instead.", 0.25],
+  ["The Matrix made more than four hundred and sixty million dollars in tickets.", 0.2],
+  ["Wild Wild West? About two hundred and twenty. And it reportedly cost a hundred and seventy to make.", 0.25],
+  ["Keanu Reeves took the role, and reportedly made thirty-five million from the first film.", 0.05],
+  ["Will's own verdict? He says he probably would have messed The Matrix up.", 0.3]
+ ]
+}
