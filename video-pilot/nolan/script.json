@@ -1,0 +1,15 @@
+{
+ "voice": "am_michael",
+ "speed": 1.18,
+ "say": {"nolan": "N OW L AH N", "oppenheimer": "AA P AH N HH AY M ER", "forbes": "F AO R B Z", "upfront": "AH P F R AH N T", "reportedly": "R IY P AO R T IH D L IY", "odyssey": "AA D AH S IY"},
+ "lines": [
+  ["Christopher Nolan reportedly gets paid before the studio makes a profit.", 0.2],
+  ["For The Odyssey, Forbes estimates he got twenty million upfront.", 0.2],
+  ["And that's just an advance on his cut.", 0.2],
+  ["Reportedly, a share of the studio's ticket money, from the very first dollar.", 0.2],
+  ["Most people with a cut wait until the movie breaks even.", 0.2],
+  ["And The Odyssey sold about one point eight billion in tickets.", 0.2],
+  ["For Oppenheimer, Variety put his pay near a hundred million.", 0.2],
+  ["So how much do you think he made this time?", 1.0]
+ ]
+}
