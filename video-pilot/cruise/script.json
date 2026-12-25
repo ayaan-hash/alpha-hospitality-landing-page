@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "say": {"maverick": "M AE V ER IH K", "reportedly": "R IY P AO R T IH D L IY"},
+ "lines": [
+  ["Tom Cruise reportedly made a hundred million dollars from one movie.", 0.2],
+  ["Top Gun Maverick. And he did it by taking less money up front.", 0.25],
+  ["About thirteen million, reportedly. Huge for us. Small for him.", 0.25],
+  ["In return, he got a share of the ticket money.", 0.25],
+  ["If the movie flopped, so did his bet.", 0.35],
+  ["It didn't flop. It made almost one and a half billion dollars.", 0.3],
+  ["He bet on himself. And he won.", 1.3]
+ ]
+}
