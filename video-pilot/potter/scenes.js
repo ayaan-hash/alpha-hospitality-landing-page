@@ -79,8 +79,8 @@ const scenes = [
     const P = [[img.castle, .5, 690, 400], [img.candle, .5, 660, 480], [img.viaduct, .5, 800, 480], [img.book, .42, 700, 1330], [img.ruin, .5, 690, 560], [img.train, .42, 760, 950], [img.books, .42, 500, 1400], [img.kilchurn, .5, 700, 440]];
     P.forEach(([m, z, fx, fy], i) => { const t0 = 17.3 + i * .1, p = out(prog(t, t0, .3)); if (!p) return; const x = 90 + (i % 2) * 460, y = 420 + (i >> 1) * 218 + 90 * (1 - p); g.globalAlpha = p; card(m, x, y, 440, 200, z * (1.04 + u * .012), fx, fy);
       const on = t >= 18.95 + i * .1; g.fillStyle = on ? 'rgba(20,8,0,.5)' : 'rgba(6,8,24,.25)'; g.fillRect(x, y, 440, 200); g.globalAlpha = 1; if (on) big('$25M', x + 220, y + 138, 124, t, 18.95 + i * .1, { color: '#fff3d6', glow: 'rgba(0,0,0,.8)' }); else text(String(i + 1), x + 26, y + 98, 92, { font: 'bold', alpha: p }); if (on) { g.strokeStyle = GOLD; g.lineWidth = 5; g.strokeRect(x, y, 440, 200); } });
-    line([['Around', 18.67], ['twenty-five', 18.95, gb]], t < 19.51 ? 540 : OFF, 1430, 112, t, .42); line([['million', 19.51, gb], ['each', 19.89, gb]], t >= 19.51 ? 540 : OFF, 1430, 124, t, .42);
-    label('$200M reported ÷ 8 episodes', t, 18.9, 1540); note('Stock photos, not from the series');
+    line([['Around', 18.67], ['twenty-five', 18.95, gb]], 540, 1395, 92, t, .42); line([['million', 19.51, gb], ['each', 19.89, gb]], 540, 1505, 92, t, .42);
+    label('$200M reported ÷ 8 episodes', t, 18.9, 1595); note('Stock photos, not from the series');
   }],
   [20.75, t => { // The first movie cost about a hundred and twenty-five million. For the whole thing.
     fill(PARCH); g.strokeStyle = 'rgba(90,60,20,.13)'; g.lineWidth = 2; for (let y = 60 + (t * 10) % 90; y < H; y += 90) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); }
