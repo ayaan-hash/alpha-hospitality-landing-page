@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "say": {"backrooms": "B AE K R UW M Z", "parsons": "P AA R S AH N Z", "youtube": "Y UW T UW B", "kane": "K EY N"},
+ "lines": [
+  ["This movie made four hundred million dollars. And its director was twenty.", 0.2],
+  ["It's Backrooms. Kane Parsons first made it as a YouTube series.", 0.25],
+  ["He was sixteen when he posted the first episode.", 0.25],
+  ["Then A twenty-four gave him a movie. It cost about ten million dollars.", 0.25],
+  ["It opened to a hundred and eighteen million, worldwide.", 0.25],
+  ["That made him the youngest director ever to open a movie at number one in North America.", 0.3],
+  ["What were you doing at twenty?", 1.3]
+ ]
+}
